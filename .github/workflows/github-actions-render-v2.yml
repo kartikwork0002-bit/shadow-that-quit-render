@@ -1,5 +1,6 @@
 name: Render "The Shadow That Quit" (CPU, parallel)
 
+
 # Public repo = unlimited free Actions minutes, 5 concurrent jobs, CPU only.
 # Repo root holds: story.json, voice/ (18 narrator wav files), render_chunk.py,
 # and this workflow under .github/workflows/.
@@ -11,6 +12,7 @@ name: Render "The Shadow That Quit" (CPU, parallel)
 # The voice folder MUST be copied in: the engine lints story.json first and
 # errors out if any beat's narrate_voice file (voice/narrator/*.wav, paths
 # relative to the story folder) is missing.
+
 
 on:
   workflow_dispatch:
@@ -36,6 +38,7 @@ on:
         required: true
         default: "219"
 
+
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -57,31 +60,8 @@ jobs:
         run: |
           curl -L -o /tmp/engine.zip https://guide.nocodehack.io/roblox-engine/nocodehack-roblox-engine.zip
           unzip -q /tmp/engine.zip
-          mv nocodehack-roblox-engine nocodehack-engine
+          mv nocodehack-roblox-engine/skills/roblox-engine/engine nocodehack-engine
           ls
           mkdir -p nocodehack-engine/stories/shadow-that-quit
           cp story.json nocodehack-engine/stories/shadow-that-quit/story.json
           cp -r voice nocodehack-engine/stories/shadow-that-quit/voice
-          cp render_chunk.py nocodehack-engine/render_chunk.py
-          echo "Voice files copied (expect 18):"
-          ls nocodehack-engine/stories/shadow-that-quit/voice/narrator/ | wc -l
-          ls nocodehack-engine/story.py nocodehack-engine/stories/shadow-that-quit/story.json
-      - name: Render chunk
-        working-directory: nocodehack-engine
-        run: |
-          TOTAL=$(( ${{ inputs.end_frame }} - ${{ inputs.start_frame }} + 1 ))
-          PER=$(( (TOTAL + 4) / 5 ))
-          START=$(( ${{ inputs.start_frame }} + ${{ matrix.chunk }} * PER ))
-          END=$(( START + PER - 1 ))
-          if [ "$END" -gt "${{ inputs.end_frame }}" ]; then END=${{ inputs.end_frame }}; fi
-          echo "Chunk ${{ matrix.chunk }}: scene ${{ inputs.scene }} frames $START-$END tier=${{ inputs.tier }}"
-          BLENDER=/tmp/blender-5.2.0-linux-x64/blender python3 render_chunk.py "${{ inputs.story }}" --tier "${{ inputs.tier }}" --scene "${{ inputs.scene }}" --start $START --end $END --chunk 10 --out out/chunk-${{ matrix.chunk }} --blender /tmp/blender-5.2.0-linux-x64/blender --max-hours 5
-      - name: Upload frames
-        uses: actions/upload-artifact@v4
-        with:
-          name: frames-chunk-${{ matrix.chunk }}
-          path: |
-            nocodehack-engine/stories/**/out/${{ inputs.tier }}/
-            nocodehack-engine/out/chunk-${{ matrix.chunk }}/checkpoint.json
-          if-no-files-found: warn
-          retention-days: 7
