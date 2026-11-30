@@ -1,0 +1,551 @@
+{
+  "captions": "word",
+  "cards": [
+    {
+      "dur": 1.2,
+      "scene": 2,
+      "t": 8.56,
+      "text": "DAY 1",
+      "type": "label"
+    },
+    {
+      "dur": 1.2,
+      "scene": 2,
+      "t": 10.16,
+      "text": "DAY 2",
+      "type": "label"
+    },
+    {
+      "dur": 1.2,
+      "scene": 2,
+      "t": 11.57,
+      "text": "DAY 3",
+      "type": "label"
+    },
+    {
+      "type": "label",
+      "scene": 2,
+      "t": 5.53,
+      "dur": 1.2,
+      "text": "PAGE 42 - HALF FINISHED"
+    },
+    {
+      "type": "label",
+      "scene": 3,
+      "t": 16.87,
+      "dur": 1.2,
+      "text": "PAGE 42 - FINISHED"
+    }
+  ],
+  "cast": [
+    {
+      "face": "smile",
+      "face_family": "drawn",
+      "hair": "#2A2A2E",
+      "hair_style": "spiky",
+      "name": "Arjun",
+      "pants": "#22303C",
+      "shirt": "#2E6FB0"
+    },
+    {
+      "face": "smile",
+      "face_family": "drawn",
+      "hair": "#3A2A1A",
+      "hair_style": "ponytail",
+      "name": "Maya",
+      "pants": "#3A3A4A",
+      "shirt": "#C0392B"
+    },
+    {
+      "face": "smile",
+      "face_family": "drawn",
+      "hair": "#2A2A2E",
+      "hair_style": "ponytail",
+      "name": "MayaShadow",
+      "pants": "#2A2A2E",
+      "shirt": "#4A4A55"
+    },
+    {
+      "face": "smile",
+      "face_family": "drawn",
+      "hair": "#2A2A2E",
+      "hair_style": "spiky",
+      "name": "ArjunShadow",
+      "pants": "#2A2A2E",
+      "shirt": "#3A3A3E"
+    }
+  ],
+  "format": "in_this_world",
+  "mood": "cheery",
+  "narrator": {
+    "voice": "Adam"
+  },
+  "scenes": [
+    {
+      "beats": [
+        {
+          "face": "joy",
+          "narrate": "In this town, your *shadow* does one chore a day for you.",
+          "t": 0.5,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/01_in_this_town_your.wav"
+        },
+        {
+          "face": "smug",
+          "narrate": "Dishes, homework, sweeping — one chore a day. Maya's shadow finished her maths homework in *four* minutes.",
+          "t": 3.15,
+          "who": "Maya",
+          "narrate_voice": "voice/narrator/02_dishes_homework_sweeping_one.wav"
+        },
+        {
+          "face": "joy",
+          "narrate": "The mayor's shadow files his taxes. Grandma's shadow does five hundred *push-ups* before breakfast.",
+          "t": 7.06,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/03_the_mayors_shadow_files.wav"
+        },
+        {
+          "face": "smile",
+          "narrate": "Everyone in town is relaxed. Nobody scrubs, nobody sweeps. Nobody... *except* me.",
+          "t": 10.3,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/04_everyone_in_town_is.wav"
+        },
+        {
+          "face": "sad",
+          "narrate": "My shadow *quit* three years ago. I'm the only one in town who does his own chores.",
+          "t": 13.08,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/05_my_shadow_quit_three.wav"
+        },
+        {
+          "face": "smile",
+          "narrate": "Every night I *whisper* to the empty floor. Please come back.",
+          "t": 16.85,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/06_every_night_i_whisper.wav"
+        }
+      ],
+      "cast": [
+        {
+          "at": [
+            -4,
+            -4
+          ],
+          "face": "smile",
+          "name": "Arjun",
+          "yaw": 30
+        },
+        {
+          "at": [
+            4,
+            -3
+          ],
+          "face": "smile",
+          "name": "Maya",
+          "yaw": 15
+        },
+        {
+          "at": [
+            5,
+            -2
+          ],
+          "face": "smile",
+          "name": "MayaShadow",
+          "yaw": 15
+        }
+      ],
+      "crowd": {
+        "area": "back",
+        "n": 10
+      },
+      "props": [
+        {
+          "kind": "book",
+          "name": "book",
+          "held_by": "MayaShadow"
+        }
+      ],
+      "seconds": 20.0,
+      "set": {
+        "preset": "street"
+      },
+      "shots": [
+        {
+          "kind": "medium",
+          "on": [
+            "MayaShadow"
+          ],
+          "t": 0.0
+        },
+        {
+          "kind": "wide",
+          "on": [
+            "Arjun",
+            "Maya"
+          ],
+          "keep_two": true,
+          "t": 3.15
+        },
+        {
+          "kind": "medium",
+          "on": [
+            "Arjun"
+          ],
+          "t": 10.3
+        },
+        {
+          "kind": "medium",
+          "on": [
+            "Arjun"
+          ],
+          "t": 16.85
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "face": "angry",
+          "narrate": "Then Maya *yelled* at her shadow.",
+          "t": 0.5,
+          "who": "Maya",
+          "narrate_voice": "voice/narrator/07_then_maya_yelled_at.wav"
+        },
+        {
+          "face": "worry",
+          "narrate": "It broke her favourite toy, so she yelled — and her shadow left for a *week*.",
+          "t": 1.94,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/08_it_broke_her_favourite.wav"
+        },
+        {
+          "speed": 6,
+          "t": 2.04,
+          "walk": [
+            [
+              8,
+              -2
+            ]
+          ],
+          "who": "MayaShadow"
+        },
+        {
+          "face": "sad",
+          "look": "book",
+          "narrate": "It left my maths book behind. Page forty-two, *half-finished*. I still keep it.",
+          "t": 5.53,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/09_it_left_my_maths.wav"
+        },
+        {
+          "face": "worry",
+          "narrate": "Day one, the dishes piled up. Day two, the homework and the sweeping.",
+          "t": 8.56,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/10_day_one_the_dishes.wav"
+        },
+        {
+          "face": "worry",
+          "look": "pile1",
+          "narrate": "Day three, the pile reached the *ceiling*.",
+          "t": 11.57,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/11_day_three_the_pile.wav"
+        },
+        {
+          "face": "sad",
+          "narrate": "I tried everything. Dishes myself — too slow. The neighbour's shadow — no. Maya's homework — I got a *zero*.",
+          "t": 13.2,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/12_i_tried_everything_dishes.wav"
+        },
+        {
+          "face": "sad",
+          "t": 17.4,
+          "who": "Maya"
+        }
+      ],
+      "cast": [
+        {
+          "at": [
+            -3,
+            -4
+          ],
+          "face": "worry",
+          "name": "Arjun",
+          "yaw": 30
+        },
+        {
+          "at": [
+            3,
+            -3
+          ],
+          "face": "smile",
+          "name": "Maya",
+          "yaw": -30
+        },
+        {
+          "at": [
+            7,
+            -2
+          ],
+          "face": "smile",
+          "name": "MayaShadow",
+          "yaw": -30
+        }
+      ],
+      "props": [
+        {
+          "at": [
+            0,
+            0
+          ],
+          "kind": "book",
+          "name": "book",
+          "on": "coffee table"
+        },
+        {
+          "at": [
+            3,
+            1
+          ],
+          "kind": "box",
+          "name": "pile1",
+          "z": 0
+        },
+        {
+          "at": [
+            3,
+            1
+          ],
+          "kind": "box",
+          "name": "pile2",
+          "z": 1
+        },
+        {
+          "at": [
+            3,
+            1
+          ],
+          "kind": "box",
+          "name": "pile3",
+          "z": 2
+        },
+        {
+          "at": [
+            3,
+            1
+          ],
+          "kind": "box",
+          "name": "pile4",
+          "z": 3
+        }
+      ],
+      "seconds": 18.3,
+      "set": {
+        "preset": "living_room"
+      },
+      "shots": [
+        {
+          "keep_two": true,
+          "kind": "wide",
+          "on": [
+            "Arjun",
+            "Maya"
+          ],
+          "t": 0.0
+        },
+        {
+          "kind": "medium",
+          "on": [
+            "Maya"
+          ],
+          "t": 0.5
+        },
+        {
+          "kind": "medium",
+          "on": [
+            "Arjun"
+          ],
+          "t": 5.53
+        },
+        {
+          "keep_two": true,
+          "kind": "wide",
+          "on": [
+            "Arjun",
+            "Maya"
+          ],
+          "t": 11.57
+        }
+      ]
+    },
+    {
+      "beats": [
+        {
+          "face": "worry",
+          "narrate": "Then I remembered the rule. Yell, and it leaves for a week. But a *whisper*... a whisper doesn't count.",
+          "t": 0.5,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/13_then_i_remembered_the.wav"
+        },
+        {
+          "face": "smile",
+          "look": "sofa",
+          "narrate": "So I whispered *sorry* to Maya's shadow under the bed.",
+          "t": 5.15,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/14_so_i_whispered_sorry.wav"
+        },
+        {
+          "face": "joy",
+          "narrate": "And it came back. And it brought a *friend*.",
+          "t": 7.55,
+          "who": "Maya",
+          "narrate_voice": "voice/narrator/15_and_it_came_back.wav"
+        },
+        {
+          "speed": 5,
+          "t": 7.55,
+          "walk": [
+            [
+              7,
+              -2
+            ]
+          ],
+          "who": "MayaShadow"
+        },
+        {
+          "speed": 5,
+          "t": 7.55,
+          "walk": [
+            [
+              -7,
+              -2
+            ]
+          ],
+          "who": "ArjunShadow"
+        },
+        {
+          "face": "joy",
+          "narrate": "My shadow. It was waiting three years for someone to whisper, not *yell*.",
+          "t": 9.63,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/16_my_shadow_it_was.wav"
+        },
+        {
+          "face": "joy",
+          "narrate": "In this town, your shadow does one chore a day. Mine just took three years to *clock* in.",
+          "t": 12.8,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/17_in_this_town_your.wav"
+        },
+        {
+          "face": "joy",
+          "look": "book",
+          "narrate": "And page forty-two? Finally *finished*.",
+          "t": 16.87,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/18_and_page_fortytwo_finally.wav"
+        }
+      ],
+      "cast": [
+        {
+          "at": [
+            -3,
+            -4
+          ],
+          "face": "sad",
+          "name": "Arjun",
+          "yaw": 30
+        },
+        {
+          "at": [
+            3,
+            -3
+          ],
+          "face": "sad",
+          "name": "Maya",
+          "yaw": -30
+        },
+        {
+          "at": [
+            8,
+            -2
+          ],
+          "face": "smile",
+          "name": "MayaShadow",
+          "yaw": -30
+        },
+        {
+          "at": [
+            -8,
+            -2
+          ],
+          "face": "smile",
+          "name": "ArjunShadow",
+          "yaw": 30
+        }
+      ],
+      "props": [
+        {
+          "at": [
+            0,
+            0
+          ],
+          "kind": "book",
+          "name": "book",
+          "on": "coffee table"
+        }
+      ],
+      "seconds": 18.5,
+      "set": {
+        "preset": "living_room",
+        "time": "night"
+      },
+      "shots": [
+        {
+          "keep_two": true,
+          "kind": "wide",
+          "on": [
+            "Arjun",
+            "Maya"
+          ],
+          "t": 0.0
+        },
+        {
+          "kind": "close",
+          "on": [
+            "Arjun"
+          ],
+          "t": 5.15
+        },
+        {
+          "keep_two": true,
+          "kind": "wide",
+          "on": [
+            "Maya",
+            "MayaShadow"
+          ],
+          "t": 7.55
+        },
+        {
+          "kind": "close",
+          "on": [
+            "Arjun"
+          ],
+          "t": 9.63
+        },
+        {
+          "kind": "medium",
+          "on": [
+            "Arjun"
+          ],
+          "t": 12.8
+        }
+      ]
+    }
+  ],
+  "title": "The Shadow That Quit"
+}
