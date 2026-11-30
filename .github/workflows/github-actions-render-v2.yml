@@ -82,7 +82,7 @@ jobs:
           echo "Rendered frames:"
           find . -path "*out*" -name "*.png" | sort || true
           mkdir -p "out/chunk-${{ matrix.chunk }}/frames"
-          find scenes -name "*.png" -exec cp {} "out/chunk-${{ matrix.chunk }}/frames/" \; 2>/dev/null || true
+          find stories -name "*.png" -exec cp {} "out/chunk-${{ matrix.chunk }}/frames/" \; 2>/dev/null || true
           ls -R "out/chunk-${{ matrix.chunk }}" || true
       - name: Upload frames
         if: always()
@@ -91,5 +91,5 @@ jobs:
           name: frames-chunk-${{ matrix.chunk }}
           path: |
             nocodehack-engine/out/chunk-${{ matrix.chunk }}
-            nocodehack-engine/scenes/**/out/**/*.png
+            nocodehack-engine/stories/**/scenes/**/out/**/*.png
           retention-days: 7
