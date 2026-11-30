@@ -57,6 +57,7 @@ jobs:
         run: |
           curl -L -o /tmp/engine.zip https://guide.nocodehack.io/roblox-engine/nocodehack-roblox-engine.zip
           unzip -q /tmp/engine.zip
+          mv nocodehack-roblox-engine nocodehack-engine
           ls
           mkdir -p nocodehack-engine/stories/shadow-that-quit
           cp story.json nocodehack-engine/stories/shadow-that-quit/story.json
