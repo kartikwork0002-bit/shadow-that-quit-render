@@ -65,3 +65,31 @@ jobs:
           mkdir -p nocodehack-engine/stories/shadow-that-quit
           cp story.json nocodehack-engine/stories/shadow-that-quit/story.json
           cp -r voice nocodehack-engine/stories/shadow-that-quit/voice
+      - name: Render chunk
+        working-directory: nocodehack-engine
+        timeout-minutes: 300
+        run: |
+          START=$(( ${{ inputs.start_frame }} + ${{ matrix.chunk }} * 12 ))
+          END=$(( START + 11 ))
+          echo "Rendering chunk ${{ matrix.chunk }}: frames $START-$END, scene ${{ inputs.scene }}, tier ${{ inputs.tier }}"
+          python3 ../render_chunk.py "${{ inputs.story }}" \
+            --tier "${{ inputs.tier }}" \
+            --scene "${{ inputs.scene }}" \
+            --start "$START" --end "$END" --chunk 12 \
+            --out "out/chunk-${{ matrix.chunk }}" \
+            --blender /tmp/blender-5.2.0-linux-x64/blender \
+            --max-hours 4
+          echo "Rendered frames:"
+          find . -path "*out*" -name "*.png" | sort || true
+          mkdir -p "out/chunk-${{ matrix.chunk }}/frames"
+          find scenes -name "*.png" -exec cp {} "out/chunk-${{ matrix.chunk }}/frames/" \; 2>/dev/null || true
+          ls -R "out/chunk-${{ matrix.chunk }}" || true
+      - name: Upload frames
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-chunk-${{ matrix.chunk }}
+          path: |
+            nocodehack-engine/out/chunk-${{ matrix.chunk }}
+            nocodehack-engine/scenes/**/out/**/*.png
+          retention-days: 7
