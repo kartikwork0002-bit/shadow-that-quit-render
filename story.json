@@ -3,38 +3,24 @@
   "cards": [
     {
       "dur": 1.2,
-      "scene": 2,
-      "t": 8.56,
-      "text": "DAY 1",
+      "scene": 1,
+      "t": 0.5,
+      "text": "NO SMUGNESS",
       "type": "label"
     },
     {
       "dur": 1.2,
       "scene": 2,
-      "t": 10.16,
-      "text": "DAY 2",
+      "t": 0.5,
+      "text": "FIFTY COINS",
       "type": "label"
     },
     {
       "dur": 1.2,
-      "scene": 2,
-      "t": 11.57,
-      "text": "DAY 3",
-      "type": "label"
-    },
-    {
-      "type": "label",
-      "scene": 2,
-      "t": 5.53,
-      "dur": 1.2,
-      "text": "PAGE 42 - HALF FINISHED"
-    },
-    {
-      "type": "label",
       "scene": 3,
-      "t": 16.87,
-      "dur": 1.2,
-      "text": "PAGE 42 - FINISHED"
+      "t": 0.5,
+      "text": "THE MASK",
+      "type": "label"
     }
   ],
   "cast": [
@@ -48,7 +34,7 @@
       "shirt": "#2E6FB0"
     },
     {
-      "face": "smile",
+      "face": "smug",
       "face_family": "drawn",
       "hair": "#3A2A1A",
       "hair_style": "ponytail",
@@ -57,22 +43,22 @@
       "shirt": "#C0392B"
     },
     {
-      "face": "smile",
+      "face": "smug",
       "face_family": "drawn",
-      "hair": "#2A2A2E",
-      "hair_style": "ponytail",
-      "name": "MayaShadow",
+      "hair": "#4A4A4A",
+      "hair_style": "short",
+      "name": "Guard",
       "pants": "#2A2A2E",
-      "shirt": "#4A4A55"
+      "shirt": "#2E8B57"
     },
     {
-      "face": "smile",
+      "face": "smug",
       "face_family": "drawn",
-      "hair": "#2A2A2E",
-      "hair_style": "spiky",
-      "name": "ArjunShadow",
+      "hair": "#4A2A1A",
+      "hair_style": "short",
+      "name": "Townie1",
       "pants": "#2A2A2E",
-      "shirt": "#3A3A3E"
+      "shirt": "#E67E22"
     }
   ],
   "format": "in_this_world",
@@ -84,185 +70,263 @@
     {
       "beats": [
         {
-          "face": "joy",
-          "narrate": "In this town, your *shadow* does one chore a day for you.",
-          "t": 0.5,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/01_in_this_town_your.wav"
+          "face": "smug",
+          "t": 0.0,
+          "who": "Maya"
         },
         {
           "face": "smug",
-          "narrate": "Dishes, homework, sweeping — one chore a day. Maya's shadow finished her maths homework in *four* minutes.",
-          "t": 3.15,
+          "t": 0.0,
+          "who": "Townie1"
+        },
+        {
+          "face": "smile",
+          "narrate": "In this town, everyone is smug all the time — except me.",
+          "t": 0.5,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/01_in_this_town_everyone.wav"
+        },
+        {
+          "face": "smug",
+          "t": 0.5,
+          "who": "Maya"
+        },
+        {
+          "face": "smug",
+          "t": 0.5,
+          "who": "Townie1"
+        },
+        {
+          "face": "smug",
+          "narrate": "They smirk while they walk. They smirk while they eat. They smirk while they *work*.",
+          "t": 3.27,
           "who": "Maya",
-          "narrate_voice": "voice/narrator/02_dishes_homework_sweeping_one.wav"
+          "narrate_voice": "voice/narrator/02_they_smirk_while_they.wav"
         },
         {
-          "face": "joy",
-          "narrate": "The mayor's shadow files his taxes. Grandma's shadow does five hundred *push-ups* before breakfast.",
-          "t": 7.06,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/03_the_mayors_shadow_files.wav"
+          "face": "smug",
+          "t": 3.27,
+          "who": "Townie1"
         },
         {
-          "face": "smile",
-          "narrate": "Everyone in town is relaxed. Nobody scrubs, nobody sweeps. Nobody... *except* me.",
-          "t": 10.3,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/04_everyone_in_town_is.wav"
+          "face": "smug",
+          "narrate": "The mayor smirks while he gives a speech. The whole town *smirks*.",
+          "t": 6.89,
+          "who": "Townie1",
+          "narrate_voice": "voice/narrator/03_the_mayor_smirks_while.wav"
         },
         {
-          "face": "sad",
-          "narrate": "My shadow *quit* three years ago. I'm the only one in town who does his own chores.",
-          "t": 13.08,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/05_my_shadow_quit_three.wav"
+          "face": "smug",
+          "t": 6.89,
+          "who": "Maya"
         },
         {
           "face": "smile",
-          "narrate": "Every night I *whisper* to the empty floor. Please come back.",
-          "t": 16.85,
+          "narrate": "The smirk never stops. Nobody stays humble. Nobody... *except* me.",
+          "t": 9.67,
           "who": "Arjun",
-          "narrate_voice": "voice/narrator/06_every_night_i_whisper.wav"
+          "narrate_voice": "voice/narrator/04_the_smirk_never_stops.wav"
+        },
+        {
+          "face": "smug",
+          "t": 9.67,
+          "who": "Maya"
+        },
+        {
+          "face": "smug",
+          "t": 9.67,
+          "who": "Townie1"
+        },
+        {
+          "face": "smile",
+          "narrate": "I stay humble. I'm the only one with a *normal* face.",
+          "t": 11.99,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/05_i_stay_humble_im.wav"
+        },
+        {
+          "face": "smug",
+          "t": 11.99,
+          "who": "Maya"
+        },
+        {
+          "face": "smug",
+          "t": 11.99,
+          "who": "Townie1"
+        },
+        {
+          "face": "smug",
+          "narrate": "Even the babies are born smirking. The town's lullaby is a *smirk*.",
+          "t": 14.67,
+          "who": "Maya",
+          "narrate_voice": "voice/narrator/06_even_the_babies_are.wav"
+        },
+        {
+          "face": "smug",
+          "t": 14.67,
+          "who": "Townie1"
         }
       ],
       "cast": [
         {
           "at": [
-            -4,
+            0,
             -4
           ],
           "face": "smile",
           "name": "Arjun",
-          "yaw": 30
+          "yaw": 0
+        },
+        {
+          "at": [
+            -4,
+            -4
+          ],
+          "face": "smug",
+          "name": "Maya",
+          "yaw": 0
         },
         {
           "at": [
             4,
-            -3
+            -4
           ],
-          "face": "smile",
-          "name": "Maya",
-          "yaw": 15
-        },
-        {
-          "at": [
-            5,
-            -2
-          ],
-          "face": "smile",
-          "name": "MayaShadow",
-          "yaw": 15
+          "face": "smug",
+          "name": "Townie1",
+          "yaw": 0
         }
       ],
-      "crowd": {
-        "area": "back",
-        "n": 10
-      },
-      "props": [
-        {
-          "kind": "book",
-          "name": "book",
-          "held_by": "MayaShadow"
-        }
-      ],
-      "seconds": 20.0,
+      "props": [],
+      "seconds": 17.9,
       "set": {
         "preset": "street"
       },
       "shots": [
         {
+          "front": true,
+          "hold": true,
           "kind": "medium",
           "on": [
-            "MayaShadow"
+            "Maya",
+            "Townie1",
+            "Arjun"
           ],
           "t": 0.0
         },
         {
+          "front": true,
+          "hold": true,
           "kind": "wide",
           "on": [
-            "Arjun",
             "Maya"
           ],
-          "keep_two": true,
-          "t": 3.15
+          "t": 3.27
         },
         {
-          "kind": "medium",
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Townie1"
+          ],
+          "t": 6.89
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
           "on": [
             "Arjun"
           ],
-          "t": 10.3
+          "t": 9.67
         },
         {
-          "kind": "medium",
+          "front": true,
+          "hold": true,
+          "kind": "wide",
           "on": [
             "Arjun"
           ],
-          "t": 16.85
+          "t": 11.99
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Maya"
+          ],
+          "t": 14.67
         }
       ]
     },
     {
       "beats": [
         {
-          "face": "angry",
-          "narrate": "Then Maya *yelled* at her shadow.",
+          "face": "smug",
+          "narrate": "Then the guard *fined* me. Fifty coins, for not being smug.",
           "t": 0.5,
+          "who": "Guard",
+          "narrate_voice": "voice/narrator/07_then_the_guard_fined.wav"
+        },
+        {
+          "face": "smug",
+          "narrate": "Maya said, be smug, Arjun. Everyone's smug here. You're the *only* one.",
+          "t": 3.06,
           "who": "Maya",
-          "narrate_voice": "voice/narrator/07_then_maya_yelled_at.wav"
+          "narrate_voice": "voice/narrator/08_maya_said_be_smug.wav"
         },
         {
-          "face": "worry",
-          "narrate": "It broke her favourite toy, so she yelled — and her shadow left for a *week*.",
-          "t": 1.94,
+          "face": "smug",
+          "t": 3.06,
+          "who": "Guard"
+        },
+        {
+          "face": "smug",
+          "narrate": "But look at the school. The exam is a smugness contest. The whole class *smirks*.",
+          "t": 5.83,
+          "who": "Maya",
+          "narrate_voice": "voice/narrator/09_but_look_at_the.wav"
+        },
+        {
+          "face": "smug",
+          "t": 5.83,
+          "who": "Guard"
+        },
+        {
+          "face": "smile",
+          "narrate": "The town smirks at a fire. They smirk while the house *burns*.",
+          "t": 9.3,
           "who": "Arjun",
-          "narrate_voice": "voice/narrator/08_it_broke_her_favourite.wav"
+          "narrate_voice": "voice/narrator/10_the_town_smirks_at.wav"
         },
         {
-          "speed": 6,
-          "t": 2.04,
-          "walk": [
-            [
-              8,
-              -2
-            ]
-          ],
-          "who": "MayaShadow"
+          "face": "smug",
+          "t": 9.3,
+          "who": "Maya"
         },
         {
-          "face": "sad",
-          "look": "book",
-          "narrate": "It left my maths book behind. Page forty-two, *half-finished*. I still keep it.",
-          "t": 5.53,
+          "face": "smile",
+          "narrate": "I tried being smug myself. I raised my chin. I felt... *nothing*.",
+          "t": 12.08,
           "who": "Arjun",
-          "narrate_voice": "voice/narrator/09_it_left_my_maths.wav"
+          "narrate_voice": "voice/narrator/11_i_tried_being_smug.wav"
         },
         {
-          "face": "worry",
-          "narrate": "Day one, the dishes piled up. Day two, the homework and the sweeping.",
-          "t": 8.56,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/10_day_one_the_dishes.wav"
+          "face": "smug",
+          "t": 12.08,
+          "who": "Maya"
         },
         {
-          "face": "worry",
-          "look": "pile1",
-          "narrate": "Day three, the pile reached the *ceiling*.",
-          "t": 11.57,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/11_day_three_the_pile.wav"
+          "face": "smug",
+          "narrate": "So the guard fined me again. A hundred coins, for staying *humble*.",
+          "t": 14.86,
+          "who": "Guard",
+          "narrate_voice": "voice/narrator/12_so_the_guard_fined.wav"
         },
         {
-          "face": "sad",
-          "narrate": "I tried everything. Dishes myself — too slow. The neighbour's shadow — no. Maya's homework — I got a *zero*.",
-          "t": 13.2,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/12_i_tried_everything_dishes.wav"
-        },
-        {
-          "face": "sad",
-          "t": 17.4,
+          "face": "smug",
+          "t": 14.86,
           "who": "Maya"
         }
       ],
@@ -272,182 +336,200 @@
             -3,
             -4
           ],
-          "face": "worry",
+          "face": "smug",
+          "name": "Guard",
+          "yaw": 0
+        },
+        {
+          "at": [
+            4,
+            -4
+          ],
+          "face": "smile",
           "name": "Arjun",
-          "yaw": 30
+          "yaw": 0
         },
         {
           "at": [
-            3,
-            -3
+            10,
+            -4
           ],
-          "face": "smile",
+          "face": "smug",
           "name": "Maya",
-          "yaw": -30
-        },
-        {
-          "at": [
-            7,
-            -2
-          ],
-          "face": "smile",
-          "name": "MayaShadow",
-          "yaw": -30
+          "yaw": 0
         }
       ],
-      "props": [
-        {
-          "at": [
-            0,
-            0
-          ],
-          "kind": "book",
-          "name": "book",
-          "on": "coffee table"
-        },
-        {
-          "at": [
-            3,
-            1
-          ],
-          "kind": "box",
-          "name": "pile1",
-          "z": 0
-        },
-        {
-          "at": [
-            3,
-            1
-          ],
-          "kind": "box",
-          "name": "pile2",
-          "z": 1
-        },
-        {
-          "at": [
-            3,
-            1
-          ],
-          "kind": "box",
-          "name": "pile3",
-          "z": 2
-        },
-        {
-          "at": [
-            3,
-            1
-          ],
-          "kind": "box",
-          "name": "pile4",
-          "z": 3
-        }
-      ],
-      "seconds": 18.3,
+      "props": [],
+      "seconds": 18.1,
       "set": {
         "preset": "living_room"
       },
       "shots": [
         {
-          "keep_two": true,
           "kind": "wide",
           "on": [
+            "Guard",
             "Arjun",
             "Maya"
           ],
           "t": 0.0
         },
         {
-          "kind": "medium",
+          "front": true,
+          "hold": true,
+          "kind": "wide",
           "on": [
-            "Maya"
+            "Guard"
           ],
           "t": 0.5
         },
         {
-          "kind": "medium",
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Maya"
+          ],
+          "t": 3.06
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Maya"
+          ],
+          "t": 5.83
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
           "on": [
             "Arjun"
           ],
-          "t": 5.53
+          "t": 9.3
         },
         {
-          "keep_two": true,
+          "front": true,
+          "hold": true,
           "kind": "wide",
           "on": [
-            "Arjun",
-            "Maya"
+            "Arjun"
           ],
-          "t": 11.57
+          "t": 12.08
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Guard"
+          ],
+          "t": 14.86
         }
       ]
     },
     {
       "beats": [
         {
-          "face": "worry",
-          "narrate": "Then I remembered the rule. Yell, and it leaves for a week. But a *whisper*... a whisper doesn't count.",
-          "t": 0.5,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/13_then_i_remembered_the.wav"
+          "face": "smug",
+          "t": 0.0,
+          "who": "Maya"
+        },
+        {
+          "face": "smug",
+          "t": 0.0,
+          "who": "Guard"
         },
         {
           "face": "smile",
-          "look": "sofa",
-          "narrate": "So I whispered *sorry* to Maya's shadow under the bed.",
-          "t": 5.15,
+          "narrate": "Then I understood. The smirk isn't pride. It's the town's *mask*.",
+          "t": 0.5,
           "who": "Arjun",
-          "narrate_voice": "voice/narrator/14_so_i_whispered_sorry.wav"
+          "narrate_voice": "voice/narrator/13_then_i_understood_the.wav"
         },
         {
-          "face": "joy",
-          "narrate": "And it came back. And it brought a *friend*.",
-          "t": 7.55,
+          "face": "smug",
+          "t": 0.5,
+          "who": "Maya"
+        },
+        {
+          "face": "smug",
+          "narrate": "It keeps smirking, and the town keeps moving. If the smirk stops, we *stop*.",
+          "t": 3.05,
           "who": "Maya",
-          "narrate_voice": "voice/narrator/15_and_it_came_back.wav"
+          "narrate_voice": "voice/narrator/14_it_keeps_smirking_and.wav"
+        },
+        {
+          "face": "smile",
+          "narrate": "But I stayed humble — and the whole town went *quiet*.",
+          "t": 6.29,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/15_but_i_stayed_humble.wav"
+        },
+        {
+          "face": "worry",
+          "t": 6.29,
+          "who": "Maya"
+        },
+        {
+          "face": "worry",
+          "t": 6.29,
+          "who": "Guard"
+        },
+        {
+          "face": "smile",
+          "narrate": "The smirks faded one by one. The crowd looked down. The whole night went *still*.",
+          "t": 8.76,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/16_the_smirks_faded_one.wav"
+        },
+        {
+          "face": "worry",
+          "t": 8.76,
+          "who": "Maya"
+        },
+        {
+          "face": "worry",
+          "t": 8.76,
+          "who": "Guard"
+        },
+        {
+          "face": "smile",
+          "narrate": "In this town, everyone is smug all the time. Me? I save my pride for the things that actually *deserve* it.",
+          "t": 12.23,
+          "who": "Arjun",
+          "narrate_voice": "voice/narrator/17_in_this_town_everyone.wav"
         },
         {
           "speed": 5,
-          "t": 7.55,
-          "walk": [
-            [
-              7,
-              -2
-            ]
-          ],
-          "who": "MayaShadow"
-        },
-        {
-          "speed": 5,
-          "t": 7.55,
+          "t": 12.28,
           "walk": [
             [
               -7,
-              -2
+              -4
             ]
           ],
-          "who": "ArjunShadow"
+          "who": "Maya"
         },
         {
-          "face": "joy",
-          "narrate": "My shadow. It was waiting three years for someone to whisper, not *yell*.",
-          "t": 9.63,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/16_my_shadow_it_was.wav"
+          "speed": 5,
+          "t": 12.28,
+          "walk": [
+            [
+              7,
+              -4
+            ]
+          ],
+          "who": "Guard"
         },
         {
-          "face": "joy",
-          "narrate": "In this town, your shadow does one chore a day. Mine just took three years to *clock* in.",
-          "t": 12.8,
+          "face": "smile",
+          "narrate": "And the 'NO SMUGNESS' sign by the door? I *turned* it around. Now it faces the town, and everyone can read it.",
+          "t": 17.08,
           "who": "Arjun",
-          "narrate_voice": "voice/narrator/17_in_this_town_your.wav"
-        },
-        {
-          "face": "joy",
-          "look": "book",
-          "narrate": "And page forty-two? Finally *finished*.",
-          "t": 16.87,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/18_and_page_fortytwo_finally.wav"
+          "narrate_voice": "voice/narrator/18_and_the_no_smugness.wav"
         }
       ],
       "cast": [
@@ -456,96 +538,106 @@
             -3,
             -4
           ],
-          "face": "sad",
-          "name": "Arjun",
-          "yaw": 30
-        },
-        {
-          "at": [
-            3,
-            -3
-          ],
-          "face": "sad",
+          "face": "smug",
           "name": "Maya",
-          "yaw": -30
+          "yaw": 0
         },
-        {
-          "at": [
-            8,
-            -2
-          ],
-          "face": "smile",
-          "name": "MayaShadow",
-          "yaw": -30
-        },
-        {
-          "at": [
-            -8,
-            -2
-          ],
-          "face": "smile",
-          "name": "ArjunShadow",
-          "yaw": 30
-        }
-      ],
-      "props": [
         {
           "at": [
             0,
-            0
+            -4
           ],
-          "kind": "book",
-          "name": "book",
-          "on": "coffee table"
+          "face": "smile",
+          "name": "Arjun",
+          "yaw": 0
+        },
+        {
+          "at": [
+            4,
+            -4
+          ],
+          "face": "smug",
+          "name": "Guard",
+          "yaw": 0
         }
       ],
-      "seconds": 18.5,
+      "crowd": {
+        "area": "back",
+        "n": 8
+      },
+      "props": [],
+      "seconds": 22.5,
       "set": {
-        "preset": "living_room",
+        "preset": "street",
         "time": "night"
       },
       "shots": [
         {
-          "keep_two": true,
           "kind": "wide",
           "on": [
+            "Guard",
             "Arjun",
             "Maya"
           ],
           "t": 0.0
         },
         {
-          "kind": "close",
-          "on": [
-            "Arjun"
-          ],
-          "t": 5.15
-        },
-        {
-          "keep_two": true,
-          "kind": "wide",
-          "on": [
-            "Maya",
-            "MayaShadow"
-          ],
-          "t": 7.55
-        },
-        {
-          "kind": "close",
-          "on": [
-            "Arjun"
-          ],
-          "t": 9.63
-        },
-        {
+          "front": true,
+          "hold": true,
           "kind": "medium",
           "on": [
+            "Arjun",
+            "Maya"
+          ],
+          "t": 0.5
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Maya"
+          ],
+          "t": 3.05
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
             "Arjun"
           ],
-          "t": 12.8
+          "t": 6.29
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Arjun"
+          ],
+          "t": 8.76
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Arjun"
+          ],
+          "t": 12.23
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Arjun"
+          ],
+          "t": 17.08
         }
       ]
     }
   ],
-  "title": "The Shadow That Quit"
+  "title": "Everyone Is Smug"
 }
