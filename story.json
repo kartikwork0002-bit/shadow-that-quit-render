@@ -34,7 +34,7 @@
       "shirt": "#2E6FB0"
     },
     {
-      "face": "lib:tired_face",
+      "face": "blink",
       "face_family": "classic",
       "hair": "#3A2A1A",
       "hair_style": "ponytail",
@@ -43,7 +43,7 @@
       "shirt": "#C0392B"
     },
     {
-      "face": "lib:tired_face",
+      "face": "blink",
       "face_family": "classic",
       "hair": "#4A4A4A",
       "hair_style": "short",
@@ -52,7 +52,7 @@
       "shirt": "#2E8B57"
     },
     {
-      "face": "lib:tired_face",
+      "face": "blink",
       "face_family": "classic",
       "hair": "#4A2A1A",
       "hair_style": "short",
@@ -61,7 +61,7 @@
       "shirt": "#E67E22"
     },
     {
-      "face": "lib:tired_face",
+      "face": "blink",
       "face_family": "classic",
       "hair": "#8A6A3A",
       "hair_style": "short",
@@ -79,7 +79,7 @@
     {
       "beats": [
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "pose": "slump",
           "t": 0.0,
           "who": "Maya"
@@ -91,19 +91,19 @@
           "who": "Arjun"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "pose": "slump",
           "t": 0.0,
           "who": "Townie1"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "pose": "slump",
           "t": 0.0,
           "who": "Baker"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "pose": "slump",
           "t": 0.0,
           "who": "Guard"
@@ -117,31 +117,31 @@
           "narrate_voice": "voice/narrator/01_in_this_town_everyone.wav"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 0.5,
           "who": "Maya",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 0.5,
           "who": "Townie1",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 0.5,
           "who": "Baker",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 0.5,
           "who": "Guard",
           "pose": "slump"
         },
         {
-          "face": "lib:yawn",
+          "face": "o",
           "narrate": "At seven o'clock sharp, the whole town yawns at once.",
           "t": 2.83,
           "who": "Maya",
@@ -149,25 +149,25 @@
           "narrate_voice": "voice/narrator/02_at_seven_oclock_sharp.wav"
         },
         {
-          "face": "lib:yawn",
+          "face": "o",
           "t": 2.83,
           "who": "Townie1",
           "pose": "slump"
         },
         {
-          "face": "lib:yawn",
+          "face": "o",
           "t": 2.83,
           "who": "Baker",
           "pose": "slump"
         },
         {
-          "face": "lib:yawn",
+          "face": "o",
           "t": 2.83,
           "who": "Guard",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "narrate": "The baker sleeps on his counter. The guard sleeps standing up.",
           "t": 5.17,
           "who": "Baker",
@@ -175,25 +175,25 @@
           "narrate_voice": "voice/narrator/03_the_baker_sleeps_on.wav"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 5.17,
           "who": "Maya",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 5.17,
           "who": "Townie1",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 5.17,
           "who": "Guard",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "narrate": "Even the babies sleep at seven, right in their prams.",
           "t": 7.74,
           "who": "Maya",
@@ -201,19 +201,19 @@
           "narrate_voice": "voice/narrator/04_even_the_babies_sleep.wav"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 7.74,
           "who": "Townie1",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 7.74,
           "who": "Baker",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 7.74,
           "who": "Guard",
           "pose": "slump"
@@ -227,25 +227,25 @@
           "narrate_voice": "voice/narrator/05_the_town_clock_strikes.wav"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 10.08,
           "who": "Maya",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 10.08,
           "who": "Townie1",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 10.08,
           "who": "Baker",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 10.08,
           "who": "Guard",
           "pose": "slump"
@@ -259,25 +259,25 @@
           "narrate_voice": "voice/narrator/06_nobody_stays_awake_nobody.wav"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 12.41,
           "who": "Maya",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 12.41,
           "who": "Townie1",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 12.41,
           "who": "Baker",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 12.41,
           "who": "Guard",
           "pose": "slump"
@@ -291,31 +291,31 @@
           "narrate_voice": "voice/narrator/07_i_stay_awake_im.wav"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 13.82,
           "who": "Maya",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 13.82,
           "who": "Townie1",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 13.82,
           "who": "Baker",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 13.82,
           "who": "Guard",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "narrate": "Maya sleeps with one eye open. She says it is for the dreams.",
           "t": 16.09,
           "who": "Maya",
@@ -323,19 +323,19 @@
           "narrate_voice": "voice/narrator/08_maya_sleeps_with_one.wav"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 16.09,
           "who": "Townie1",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 16.09,
           "who": "Baker",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 16.09,
           "who": "Guard",
           "pose": "slump"
@@ -347,7 +347,7 @@
             -3,
             -4
           ],
-          "face": "lib:tired_face",
+          "face": "blink",
           "name": "Maya",
           "yaw": 0
         },
@@ -365,7 +365,7 @@
             3,
             -4
           ],
-          "face": "lib:tired_face",
+          "face": "blink",
           "name": "Townie1",
           "yaw": 0
         },
@@ -374,7 +374,7 @@
             7,
             -4
           ],
-          "face": "lib:tired_face",
+          "face": "blink",
           "name": "Baker",
           "yaw": 0
         },
@@ -383,7 +383,7 @@
             10,
             -4
           ],
-          "face": "lib:tired_face",
+          "face": "blink",
           "name": "Guard",
           "yaw": 0
         }
@@ -502,7 +502,7 @@
     {
       "beats": [
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "pose": "idle",
           "t": 0.0,
           "who": "Guard"
@@ -535,7 +535,7 @@
           "narrate_voice": "voice/narrator/10_night_two_i_hid.wav"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 3.97,
           "who": "Guard",
           "pose": "idle"
@@ -549,7 +549,7 @@
           "narrate_voice": "voice/narrator/11_i_held_my_breath.wav"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 7.21,
           "who": "Guard"
         },
@@ -571,7 +571,7 @@
             -9,
             1
           ],
-          "face": "lib:tired_face",
+          "face": "blink",
           "name": "Guard",
           "yaw": 0
         },
@@ -640,7 +640,7 @@
     {
       "beats": [
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "pose": "slump",
           "t": 0.0,
           "who": "Maya"
@@ -652,25 +652,25 @@
           "who": "Arjun"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "pose": "slump",
           "t": 0.0,
           "who": "Guard"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "pose": "slump",
           "t": 0.0,
           "who": "Baker"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "pose": "slump",
           "t": 0.0,
           "who": "Townie1"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "narrate": "Night three, I watched Maya's open eye. At *seven-oh-one,* it opened wide.",
           "t": 0.5,
           "who": "Maya",
@@ -678,19 +678,19 @@
           "narrate_voice": "voice/narrator/12_night_three_i_watched.wav"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 0.5,
           "who": "Guard",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 0.5,
           "who": "Baker",
           "pose": "slump"
         },
         {
-          "face": "lib:tired_face",
+          "face": "blink",
           "t": 0.5,
           "who": "Townie1",
           "pose": "slump"
@@ -888,7 +888,7 @@
             -6,
             -4
           ],
-          "face": "lib:tired_face",
+          "face": "blink",
           "name": "Maya",
           "yaw": 0
         },
@@ -906,7 +906,7 @@
             3,
             -4
           ],
-          "face": "lib:tired_face",
+          "face": "blink",
           "name": "Guard",
           "yaw": 0
         },
@@ -915,7 +915,7 @@
             6,
             -4
           ],
-          "face": "lib:tired_face",
+          "face": "blink",
           "name": "Baker",
           "yaw": 0
         },
@@ -924,7 +924,7 @@
             9,
             -4
           ],
-          "face": "lib:tired_face",
+          "face": "blink",
           "name": "Townie1",
           "yaw": 0
         }
