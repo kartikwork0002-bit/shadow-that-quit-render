@@ -5,28 +5,28 @@
       "dur": 1.2,
       "scene": 1,
       "t": 0.5,
-      "text": "NO SMUGNESS",
+      "text": "SEVEN O'CLOCK",
       "type": "label"
     },
     {
       "dur": 1.2,
       "scene": 2,
       "t": 0.5,
-      "text": "FIFTY COINS",
+      "text": "THREE STRIKES",
       "type": "label"
     },
     {
       "dur": 1.2,
       "scene": 3,
       "t": 0.5,
-      "text": "THE MASK",
+      "text": "NIGHT THREE",
       "type": "label"
     }
   ],
   "cast": [
     {
       "face": "smile",
-      "face_family": "drawn",
+      "face_family": "classic",
       "hair": "#2A2A2E",
       "hair_style": "spiky",
       "name": "Arjun",
@@ -34,8 +34,8 @@
       "shirt": "#2E6FB0"
     },
     {
-      "face": "smug",
-      "face_family": "drawn",
+      "face": "lib:tired_face",
+      "face_family": "classic",
       "hair": "#3A2A1A",
       "hair_style": "ponytail",
       "name": "Maya",
@@ -43,8 +43,8 @@
       "shirt": "#C0392B"
     },
     {
-      "face": "smug",
-      "face_family": "drawn",
+      "face": "lib:tired_face",
+      "face_family": "classic",
       "hair": "#4A4A4A",
       "hair_style": "short",
       "name": "Guard",
@@ -52,13 +52,22 @@
       "shirt": "#2E8B57"
     },
     {
-      "face": "smug",
-      "face_family": "drawn",
+      "face": "lib:tired_face",
+      "face_family": "classic",
       "hair": "#4A2A1A",
       "hair_style": "short",
       "name": "Townie1",
       "pants": "#2A2A2E",
       "shirt": "#E67E22"
+    },
+    {
+      "face": "lib:tired_face",
+      "face_family": "classic",
+      "hair": "#8A6A3A",
+      "hair_style": "short",
+      "name": "Baker",
+      "pants": "#3A3A4A",
+      "shirt": "#F5F5F5"
     }
   ],
   "format": "in_this_world",
@@ -70,104 +79,278 @@
     {
       "beats": [
         {
-          "face": "smug",
+          "face": "lib:tired_face",
+          "pose": "slump",
           "t": 0.0,
           "who": "Maya"
         },
         {
-          "face": "smug",
+          "face": "smile",
+          "pose": "idle",
+          "t": 0.0,
+          "who": "Arjun"
+        },
+        {
+          "face": "lib:tired_face",
+          "pose": "slump",
           "t": 0.0,
           "who": "Townie1"
         },
         {
+          "face": "lib:tired_face",
+          "pose": "slump",
+          "t": 0.0,
+          "who": "Baker"
+        },
+        {
+          "face": "lib:tired_face",
+          "pose": "slump",
+          "t": 0.0,
+          "who": "Guard"
+        },
+        {
           "face": "smile",
-          "narrate": "In this town, everyone is smug all the time — except me.",
+          "narrate": "In this town, everyone sleeps at *seven* — except me.",
           "t": 0.5,
           "who": "Arjun",
+          "pose": "idle",
           "narrate_voice": "voice/narrator/01_in_this_town_everyone.wav"
         },
         {
-          "face": "smug",
+          "face": "lib:tired_face",
           "t": 0.5,
-          "who": "Maya"
-        },
-        {
-          "face": "smug",
-          "t": 0.5,
-          "who": "Townie1"
-        },
-        {
-          "face": "smug",
-          "narrate": "They smirk while they walk. They smirk while they eat. They smirk while they *work*.",
-          "t": 3.27,
           "who": "Maya",
-          "narrate_voice": "voice/narrator/02_they_smirk_while_they.wav"
+          "pose": "slump"
         },
         {
-          "face": "smug",
-          "t": 3.27,
-          "who": "Townie1"
-        },
-        {
-          "face": "smug",
-          "narrate": "The mayor smirks while he gives a speech. The whole town *smirks*.",
-          "t": 6.89,
+          "face": "lib:tired_face",
+          "t": 0.5,
           "who": "Townie1",
-          "narrate_voice": "voice/narrator/03_the_mayor_smirks_while.wav"
+          "pose": "slump"
         },
         {
-          "face": "smug",
-          "t": 6.89,
-          "who": "Maya"
+          "face": "lib:tired_face",
+          "t": 0.5,
+          "who": "Baker",
+          "pose": "slump"
         },
         {
-          "face": "smile",
-          "narrate": "The smirk never stops. Nobody stays humble. Nobody... *except* me.",
-          "t": 9.67,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/04_the_smirk_never_stops.wav"
+          "face": "lib:tired_face",
+          "t": 0.5,
+          "who": "Guard",
+          "pose": "slump"
         },
         {
-          "face": "smug",
-          "t": 9.67,
-          "who": "Maya"
-        },
-        {
-          "face": "smug",
-          "t": 9.67,
-          "who": "Townie1"
-        },
-        {
-          "face": "smile",
-          "narrate": "I stay humble. I'm the only one with a *normal* face.",
-          "t": 11.99,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/05_i_stay_humble_im.wav"
-        },
-        {
-          "face": "smug",
-          "t": 11.99,
-          "who": "Maya"
-        },
-        {
-          "face": "smug",
-          "t": 11.99,
-          "who": "Townie1"
-        },
-        {
-          "face": "smug",
-          "narrate": "Even the babies are born smirking. The town's lullaby is a *smirk*.",
-          "t": 14.67,
+          "face": "lib:yawn",
+          "narrate": "At seven o'clock sharp, the whole town yawns at once.",
+          "t": 2.83,
           "who": "Maya",
-          "narrate_voice": "voice/narrator/06_even_the_babies_are.wav"
+          "pose": "slump",
+          "narrate_voice": "voice/narrator/02_at_seven_oclock_sharp.wav"
         },
         {
-          "face": "smug",
-          "t": 14.67,
-          "who": "Townie1"
+          "face": "lib:yawn",
+          "t": 2.83,
+          "who": "Townie1",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:yawn",
+          "t": 2.83,
+          "who": "Baker",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:yawn",
+          "t": 2.83,
+          "who": "Guard",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "narrate": "The baker sleeps on his counter. The guard sleeps standing up.",
+          "t": 5.17,
+          "who": "Baker",
+          "pose": "slump",
+          "narrate_voice": "voice/narrator/03_the_baker_sleeps_on.wav"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 5.17,
+          "who": "Maya",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 5.17,
+          "who": "Townie1",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 5.17,
+          "who": "Guard",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "narrate": "Even the babies sleep at seven, right in their prams.",
+          "t": 7.74,
+          "who": "Maya",
+          "pose": "slump",
+          "narrate_voice": "voice/narrator/04_even_the_babies_sleep.wav"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 7.74,
+          "who": "Townie1",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 7.74,
+          "who": "Baker",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 7.74,
+          "who": "Guard",
+          "pose": "slump"
+        },
+        {
+          "face": "smile",
+          "narrate": "The town clock strikes seven, and every light goes out.",
+          "t": 10.08,
+          "who": "Arjun",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/05_the_town_clock_strikes.wav"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 10.08,
+          "who": "Maya",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 10.08,
+          "who": "Townie1",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 10.08,
+          "who": "Baker",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 10.08,
+          "who": "Guard",
+          "pose": "slump"
+        },
+        {
+          "face": "smile",
+          "narrate": "Nobody stays awake. Nobody... *except* me.",
+          "t": 12.41,
+          "who": "Arjun",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/06_nobody_stays_awake_nobody.wav"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 12.41,
+          "who": "Maya",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 12.41,
+          "who": "Townie1",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 12.41,
+          "who": "Baker",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 12.41,
+          "who": "Guard",
+          "pose": "slump"
+        },
+        {
+          "face": "smile",
+          "narrate": "I stay *awake.* I'm the only one with open eyes.",
+          "t": 13.82,
+          "who": "Arjun",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/07_i_stay_awake_im.wav"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 13.82,
+          "who": "Maya",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 13.82,
+          "who": "Townie1",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 13.82,
+          "who": "Baker",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 13.82,
+          "who": "Guard",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "narrate": "Maya sleeps with one eye open. She says it is for the dreams.",
+          "t": 16.09,
+          "who": "Maya",
+          "pose": "slump",
+          "narrate_voice": "voice/narrator/08_maya_sleeps_with_one.wav"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 16.09,
+          "who": "Townie1",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 16.09,
+          "who": "Baker",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 16.09,
+          "who": "Guard",
+          "pose": "slump"
         }
       ],
       "cast": [
+        {
+          "at": [
+            -3,
+            -4
+          ],
+          "face": "lib:tired_face",
+          "name": "Maya",
+          "yaw": 0
+        },
         {
           "at": [
             0,
@@ -179,27 +362,56 @@
         },
         {
           "at": [
-            -4,
+            3,
             -4
           ],
-          "face": "smug",
-          "name": "Maya",
+          "face": "lib:tired_face",
+          "name": "Townie1",
           "yaw": 0
         },
         {
           "at": [
-            4,
+            7,
             -4
           ],
-          "face": "smug",
-          "name": "Townie1",
+          "face": "lib:tired_face",
+          "name": "Baker",
+          "yaw": 0
+        },
+        {
+          "at": [
+            10,
+            -4
+          ],
+          "face": "lib:tired_face",
+          "name": "Guard",
           "yaw": 0
         }
       ],
-      "props": [],
-      "seconds": 17.9,
+      "seconds": 19.7,
       "set": {
-        "preset": "street"
+        "preset": "street",
+        "time": "evening",
+        "mood": "sunset",
+        "dress": [
+          {
+            "asset": "clothing-table",
+            "at": [
+              7,
+              -3
+            ],
+            "name": "counter"
+          },
+          {
+            "asset": "display-bread",
+            "at": [
+              7,
+              -3
+            ],
+            "z": 1.6,
+            "solid": false
+          }
+        ]
       },
       "shots": [
         {
@@ -218,18 +430,43 @@
           "hold": true,
           "kind": "wide",
           "on": [
-            "Maya"
+            "Maya",
+            "Townie1",
+            "Arjun"
           ],
-          "t": 3.27
+          "t": 2.83
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "medium",
+          "on": [
+            "Baker",
+            "Guard"
+          ],
+          "t": 5.17
         },
         {
           "front": true,
           "hold": true,
           "kind": "wide",
           "on": [
-            "Townie1"
+            "Maya",
+            "Townie1",
+            "Arjun"
           ],
-          "t": 6.89
+          "t": 7.74
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Maya",
+            "Townie1",
+            "Arjun"
+          ],
+          "t": 10.08
         },
         {
           "front": true,
@@ -238,139 +475,127 @@
           "on": [
             "Arjun"
           ],
-          "t": 9.67
+          "t": 12.41
         },
         {
           "front": true,
           "hold": true,
-          "kind": "wide",
+          "kind": "medium",
           "on": [
-            "Arjun"
+            "Arjun",
+            "Maya"
           ],
-          "t": 11.99
+          "t": 13.82
         },
         {
           "front": true,
           "hold": true,
-          "kind": "wide",
+          "kind": "medium",
           "on": [
             "Maya"
           ],
-          "t": 14.67
+          "t": 16.09
         }
-      ]
+      ],
+      "props": []
     },
     {
       "beats": [
         {
-          "face": "smug",
-          "narrate": "Then the guard *fined* me. Fifty coins, for not being smug.",
+          "face": "lib:tired_face",
+          "pose": "idle",
+          "t": 0.0,
+          "who": "Guard"
+        },
+        {
+          "face": "worry",
+          "pose": "idle",
+          "t": 0.0,
+          "who": "Arjun"
+        },
+        {
+          "face": "angry",
+          "narrate": "Night one, the guard caught me awake. He said, three strikes and you leave town.",
           "t": 0.5,
           "who": "Guard",
-          "narrate_voice": "voice/narrator/07_then_the_guard_fined.wav"
+          "narrate_voice": "voice/narrator/09_night_one_the_guard.wav"
         },
         {
-          "face": "smug",
-          "narrate": "Maya said, be smug, Arjun. Everyone's smug here. You're the *only* one.",
-          "t": 3.06,
-          "who": "Maya",
-          "narrate_voice": "voice/narrator/08_maya_said_be_smug.wav"
-        },
-        {
-          "face": "smug",
-          "t": 3.06,
-          "who": "Guard"
-        },
-        {
-          "face": "smug",
-          "narrate": "But look at the school. The exam is a smugness contest. The whole class *smirks*.",
-          "t": 5.83,
-          "who": "Maya",
-          "narrate_voice": "voice/narrator/09_but_look_at_the.wav"
-        },
-        {
-          "face": "smug",
-          "t": 5.83,
-          "who": "Guard"
-        },
-        {
-          "face": "smile",
-          "narrate": "The town smirks at a fire. They smirk while the house *burns*.",
-          "t": 9.3,
+          "face": "worry",
+          "t": 0.5,
           "who": "Arjun",
-          "narrate_voice": "voice/narrator/10_the_town_smirks_at.wav"
+          "pose": "idle"
         },
         {
-          "face": "smug",
-          "t": 9.3,
-          "who": "Maya"
-        },
-        {
-          "face": "smile",
-          "narrate": "I tried being smug myself. I raised my chin. I felt... *nothing*.",
-          "t": 12.08,
+          "face": "worry",
+          "narrate": "Night two, I hid under my blanket with a torch. The guard knocked twice.",
+          "t": 3.97,
           "who": "Arjun",
-          "narrate_voice": "voice/narrator/11_i_tried_being_smug.wav"
+          "pose": "cover_mouth_R",
+          "narrate_voice": "voice/narrator/10_night_two_i_hid.wav"
         },
         {
-          "face": "smug",
-          "t": 12.08,
-          "who": "Maya"
-        },
-        {
-          "face": "smug",
-          "narrate": "So the guard fined me again. A hundred coins, for staying *humble*.",
-          "t": 14.86,
+          "face": "lib:tired_face",
+          "t": 3.97,
           "who": "Guard",
-          "narrate_voice": "voice/narrator/12_so_the_guard_fined.wav"
+          "pose": "idle"
         },
         {
-          "face": "smug",
-          "t": 14.86,
-          "who": "Maya"
+          "face": "worry",
+          "narrate": "I held my breath. He walked away. But my torch was still on.",
+          "t": 7.21,
+          "who": "Arjun",
+          "pose": "cover_mouth_R",
+          "narrate_voice": "voice/narrator/11_i_held_my_breath.wav"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 7.21,
+          "who": "Guard"
+        },
+        {
+          "speed": 5,
+          "t": 7.21,
+          "walk": [
+            [
+              -12,
+              4
+            ]
+          ],
+          "who": "Guard"
         }
       ],
       "cast": [
         {
           "at": [
-            -3,
-            -4
+            -9,
+            1
           ],
-          "face": "smug",
+          "face": "lib:tired_face",
           "name": "Guard",
           "yaw": 0
         },
         {
           "at": [
-            4,
-            -4
+            -6,
+            1
           ],
-          "face": "smile",
+          "face": "worry",
           "name": "Arjun",
-          "yaw": 0
-        },
-        {
-          "at": [
-            10,
-            -4
-          ],
-          "face": "smug",
-          "name": "Maya",
           "yaw": 0
         }
       ],
-      "props": [],
-      "seconds": 18.1,
+      "seconds": 10.6,
       "set": {
-        "preset": "living_room"
+        "preset": "bedroom",
+        "time": "night"
       },
       "shots": [
         {
           "kind": "wide",
           "on": [
             "Guard",
-            "Arjun",
-            "Maya"
+            "Arjun"
           ],
           "t": 0.0
         },
@@ -379,166 +604,291 @@
           "hold": true,
           "kind": "wide",
           "on": [
-            "Guard"
+            "Guard",
+            "Arjun"
           ],
           "t": 0.5
         },
         {
           "front": true,
           "hold": true,
-          "kind": "wide",
-          "on": [
-            "Maya"
-          ],
-          "t": 3.06
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "wide",
-          "on": [
-            "Maya"
-          ],
-          "t": 5.83
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "wide",
+          "kind": "medium",
           "on": [
             "Arjun"
           ],
-          "t": 9.3
+          "t": 3.97
         },
         {
           "front": true,
           "hold": true,
-          "kind": "wide",
+          "kind": "medium",
           "on": [
-            "Arjun"
-          ],
-          "t": 12.08
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "wide",
-          "on": [
+            "Arjun",
             "Guard"
           ],
-          "t": 14.86
+          "t": 7.21
+        }
+      ],
+      "props": [
+        {
+          "held_by": "Arjun",
+          "kind": "phone",
+          "name": "phone"
         }
       ]
     },
     {
       "beats": [
         {
-          "face": "smug",
+          "face": "lib:tired_face",
+          "pose": "slump",
           "t": 0.0,
           "who": "Maya"
         },
         {
-          "face": "smug",
+          "face": "smile",
+          "pose": "idle",
+          "t": 0.0,
+          "who": "Arjun"
+        },
+        {
+          "face": "lib:tired_face",
+          "pose": "slump",
           "t": 0.0,
           "who": "Guard"
         },
         {
-          "face": "smile",
-          "narrate": "Then I understood. The smirk isn't pride. It's the town's *mask*.",
-          "t": 0.5,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/13_then_i_understood_the.wav"
+          "face": "lib:tired_face",
+          "pose": "slump",
+          "t": 0.0,
+          "who": "Baker"
         },
         {
-          "face": "smug",
-          "t": 0.5,
-          "who": "Maya"
+          "face": "lib:tired_face",
+          "pose": "slump",
+          "t": 0.0,
+          "who": "Townie1"
         },
         {
-          "face": "smug",
-          "narrate": "It keeps smirking, and the town keeps moving. If the smirk stops, we *stop*.",
-          "t": 3.05,
+          "face": "lib:tired_face",
+          "narrate": "Night three, I watched Maya's open eye. At *seven-oh-one,* it opened wide.",
+          "t": 0.5,
           "who": "Maya",
-          "narrate_voice": "voice/narrator/14_it_keeps_smirking_and.wav"
+          "pose": "slump",
+          "narrate_voice": "voice/narrator/12_night_three_i_watched.wav"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 0.5,
+          "who": "Guard",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 0.5,
+          "who": "Baker",
+          "pose": "slump"
+        },
+        {
+          "face": "lib:tired_face",
+          "t": 0.5,
+          "who": "Townie1",
+          "pose": "slump"
         },
         {
           "face": "smile",
-          "narrate": "But I stayed humble — and the whole town went *quiet*.",
-          "t": 6.29,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/15_but_i_stayed_humble.wav"
-        },
-        {
-          "face": "worry",
-          "t": 6.29,
+          "pose": "idle",
+          "t": 2.33,
           "who": "Maya"
         },
         {
-          "face": "worry",
-          "t": 6.29,
-          "who": "Guard"
+          "face": "smile",
+          "narrate": "The lights came back on. The stalls opened. The whole town woke up.",
+          "t": 3.29,
+          "who": "Arjun",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/13_the_lights_came_back.wav"
         },
         {
           "face": "smile",
-          "narrate": "The smirks faded one by one. The crowd looked down. The whole night went *still*.",
-          "t": 8.76,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/16_the_smirks_faded_one.wav"
-        },
-        {
-          "face": "worry",
-          "t": 8.76,
-          "who": "Maya"
-        },
-        {
-          "face": "worry",
-          "t": 8.76,
-          "who": "Guard"
+          "t": 3.29,
+          "who": "Maya",
+          "pose": "idle"
         },
         {
           "face": "smile",
-          "narrate": "In this town, everyone is smug all the time. Me? I save my pride for the things that actually *deserve* it.",
-          "t": 12.23,
-          "who": "Arjun",
-          "narrate_voice": "voice/narrator/17_in_this_town_everyone.wav"
-        },
-        {
-          "speed": 5,
-          "t": 12.28,
-          "walk": [
-            [
-              -7,
-              -4
-            ]
-          ],
-          "who": "Maya"
-        },
-        {
-          "speed": 5,
-          "t": 12.28,
-          "walk": [
-            [
-              7,
-              -4
-            ]
-          ],
-          "who": "Guard"
+          "t": 3.29,
+          "who": "Guard",
+          "pose": "idle"
         },
         {
           "face": "smile",
-          "narrate": "And the 'NO SMUGNESS' sign by the door? I *turned* it around. Now it faces the town, and everyone can read it.",
-          "t": 17.08,
+          "t": 3.29,
+          "who": "Baker",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 3.29,
+          "who": "Townie1",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "narrate": "The baker was baking. The guard was dancing. The babies were laughing.",
+          "t": 6.36,
+          "who": "Guard",
+          "pose": "cheer",
+          "narrate_voice": "voice/narrator/14_the_baker_was_baking.wav"
+        },
+        {
+          "face": "smile",
+          "t": 6.36,
+          "who": "Maya",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 6.36,
+          "who": "Baker",
+          "pose": "lean_in"
+        },
+        {
+          "face": "smile",
+          "t": 6.36,
+          "who": "Townie1",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "narrate": "Maya winked at me. She said, we sleep at seven. For *one* *minute.*",
+          "t": 9.14,
+          "who": "Maya",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/15_maya_winked_at_me.wav"
+        },
+        {
+          "face": "smile",
+          "t": 9.14,
+          "who": "Guard",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 9.14,
+          "who": "Baker",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 9.14,
+          "who": "Townie1",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "narrate": "One minute of sleep, and the night is ours. The rule never said all night.",
+          "t": 12.15,
           "who": "Arjun",
-          "narrate_voice": "voice/narrator/18_and_the_no_smugness.wav"
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/16_one_minute_of_sleep.wav"
+        },
+        {
+          "face": "smile",
+          "t": 12.15,
+          "who": "Maya",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 12.15,
+          "who": "Guard",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 12.15,
+          "who": "Baker",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 12.15,
+          "who": "Townie1",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "narrate": "I slept my one minute. Then I danced till morning, with open eyes.",
+          "t": 15.61,
+          "who": "Arjun",
+          "pose": "cheer",
+          "narrate_voice": "voice/narrator/17_i_slept_my_one.wav"
+        },
+        {
+          "face": "smile",
+          "t": 15.61,
+          "who": "Maya",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 15.61,
+          "who": "Guard",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 15.61,
+          "who": "Baker",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 15.61,
+          "who": "Townie1",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "narrate": "In this town, everyone sleeps at seven. Me? I sleep at seven too — for exactly one minute.",
+          "t": 18.62,
+          "who": "Arjun",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/18_in_this_town_everyone.wav"
+        },
+        {
+          "face": "smile",
+          "t": 18.62,
+          "who": "Maya",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 18.62,
+          "who": "Guard",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 18.62,
+          "who": "Baker",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 18.62,
+          "who": "Townie1",
+          "pose": "idle"
         }
       ],
       "cast": [
         {
           "at": [
-            -3,
+            -6,
             -4
           ],
-          "face": "smug",
+          "face": "lib:tired_face",
           "name": "Maya",
           "yaw": 0
         },
@@ -553,31 +903,63 @@
         },
         {
           "at": [
-            4,
+            3,
             -4
           ],
-          "face": "smug",
+          "face": "lib:tired_face",
           "name": "Guard",
+          "yaw": 0
+        },
+        {
+          "at": [
+            6,
+            -4
+          ],
+          "face": "lib:tired_face",
+          "name": "Baker",
+          "yaw": 0
+        },
+        {
+          "at": [
+            9,
+            -4
+          ],
+          "face": "lib:tired_face",
+          "name": "Townie1",
           "yaw": 0
         }
       ],
-      "crowd": {
-        "area": "back",
-        "n": 8
-      },
-      "props": [],
-      "seconds": 22.5,
+      "seconds": 23.2,
       "set": {
         "preset": "street",
-        "time": "night"
+        "time": "night",
+        "dress": [
+          {
+            "asset": "clothing-table",
+            "at": [
+              6,
+              -3
+            ],
+            "name": "counter"
+          },
+          {
+            "asset": "display-bread",
+            "at": [
+              6,
+              -3
+            ],
+            "z": 1.6,
+            "solid": false
+          }
+        ]
       },
       "shots": [
         {
           "kind": "wide",
           "on": [
-            "Guard",
+            "Maya",
             "Arjun",
-            "Maya"
+            "Guard"
           ],
           "t": 0.0
         },
@@ -586,7 +968,6 @@
           "hold": true,
           "kind": "medium",
           "on": [
-            "Arjun",
             "Maya"
           ],
           "t": 0.5
@@ -596,9 +977,40 @@
           "hold": true,
           "kind": "wide",
           "on": [
+            "Maya",
+            "Arjun",
+            "Guard"
+          ],
+          "t": 3.29
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Baker",
+            "Guard"
+          ],
+          "t": 6.36
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "medium",
+          "on": [
             "Maya"
           ],
-          "t": 3.05
+          "t": 9.14
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Arjun",
+            "Maya"
+          ],
+          "t": 12.15
         },
         {
           "front": true,
@@ -607,37 +1019,24 @@
           "on": [
             "Arjun"
           ],
-          "t": 6.29
+          "t": 15.61
         },
         {
           "front": true,
           "hold": true,
-          "kind": "wide",
+          "kind": "medium",
           "on": [
             "Arjun"
           ],
-          "t": 8.76
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "wide",
-          "on": [
-            "Arjun"
-          ],
-          "t": 12.23
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "wide",
-          "on": [
-            "Arjun"
-          ],
-          "t": 17.08
+          "t": 18.62
         }
-      ]
+      ],
+      "props": [],
+      "crowd": {
+        "area": "back",
+        "n": 8
+      }
     }
   ],
-  "title": "Everyone Is Smug"
+  "title": "Everyone Sleeps at Seven"
 }
