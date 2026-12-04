@@ -4,22 +4,22 @@
     {
       "dur": 1.2,
       "scene": 1,
-      "t": 0.5,
-      "text": "SEVEN O'CLOCK",
+      "t": 9.07,
+      "text": "WAIT FOR THE BUS, ARMS CROSSED, ALWAYS",
       "type": "label"
     },
     {
       "dur": 1.2,
       "scene": 2,
-      "t": 0.5,
+      "t": 2.83,
       "text": "THREE STRIKES",
       "type": "label"
     },
     {
       "dur": 1.2,
       "scene": 3,
-      "t": 0.5,
-      "text": "NIGHT THREE",
+      "t": 3.23,
+      "text": "IT ONLY SAID, WAIT FOR THE BUS",
       "type": "label"
     }
   ],
@@ -28,13 +28,13 @@
       "face": "smile",
       "face_family": "classic",
       "hair": "#2A2A2E",
-      "hair_style": "spiky",
+      "hair_style": "short",
       "name": "Arjun",
       "pants": "#22303C",
       "shirt": "#2E6FB0"
     },
     {
-      "face": "blink",
+      "face": "neutral",
       "face_family": "classic",
       "hair": "#3A2A1A",
       "hair_style": "ponytail",
@@ -43,7 +43,7 @@
       "shirt": "#C0392B"
     },
     {
-      "face": "blink",
+      "face": "neutral",
       "face_family": "classic",
       "hair": "#4A4A4A",
       "hair_style": "short",
@@ -52,22 +52,13 @@
       "shirt": "#2E8B57"
     },
     {
-      "face": "blink",
+      "face": "neutral",
       "face_family": "classic",
       "hair": "#4A2A1A",
       "hair_style": "short",
-      "name": "Townie1",
+      "name": "Baker",
       "pants": "#2A2A2E",
       "shirt": "#E67E22"
-    },
-    {
-      "face": "blink",
-      "face_family": "classic",
-      "hair": "#8A6A3A",
-      "hair_style": "short",
-      "name": "Baker",
-      "pants": "#3A3A4A",
-      "shirt": "#F5F5F5"
     }
   ],
   "format": "in_this_world",
@@ -79,10 +70,22 @@
     {
       "beats": [
         {
-          "face": "blink",
-          "pose": "slump",
+          "face": "smile",
+          "pose": "idle",
           "t": 0.0,
           "who": "Maya"
+        },
+        {
+          "face": "smile",
+          "pose": "idle",
+          "t": 0.0,
+          "who": "Baker"
+        },
+        {
+          "face": "smug",
+          "pose": "arms_crossed",
+          "t": 0.0,
+          "who": "Guard"
         },
         {
           "face": "smile",
@@ -91,325 +94,239 @@
           "who": "Arjun"
         },
         {
-          "face": "blink",
-          "pose": "slump",
-          "t": 0.0,
-          "who": "Townie1"
-        },
-        {
-          "face": "blink",
-          "pose": "slump",
-          "t": 0.0,
-          "who": "Baker"
-        },
-        {
-          "face": "blink",
-          "pose": "slump",
-          "t": 0.0,
-          "who": "Guard"
-        },
-        {
           "face": "smile",
-          "narrate": "In this town, everyone sleeps at *seven* — except me.",
+          "narrate": "In this town, everyone *crosses* their arms when they wait — except me.",
           "t": 0.5,
           "who": "Arjun",
           "pose": "idle",
           "narrate_voice": "voice/narrator/01_in_this_town_everyone.wav"
         },
         {
-          "face": "blink",
+          "face": "smile",
           "t": 0.5,
           "who": "Maya",
-          "pose": "slump"
+          "pose": "idle"
         },
         {
-          "face": "blink",
-          "t": 0.5,
-          "who": "Townie1",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 0.5,
-          "who": "Baker",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
+          "face": "smug",
           "t": 0.5,
           "who": "Guard",
-          "pose": "slump"
-        },
-        {
-          "face": "o",
-          "narrate": "At seven o'clock sharp, the whole town yawns at once.",
-          "t": 2.83,
-          "who": "Maya",
-          "pose": "slump",
-          "narrate_voice": "voice/narrator/02_at_seven_oclock_sharp.wav"
-        },
-        {
-          "face": "o",
-          "t": 2.83,
-          "who": "Townie1",
-          "pose": "slump"
-        },
-        {
-          "face": "o",
-          "t": 2.83,
-          "who": "Baker",
-          "pose": "slump"
-        },
-        {
-          "face": "o",
-          "t": 2.83,
-          "who": "Guard",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "narrate": "The baker sleeps on his counter. The guard sleeps standing up.",
-          "t": 5.17,
-          "who": "Baker",
-          "pose": "slump",
-          "narrate_voice": "voice/narrator/03_the_baker_sleeps_on.wav"
-        },
-        {
-          "face": "blink",
-          "t": 5.17,
-          "who": "Maya",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 5.17,
-          "who": "Townie1",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 5.17,
-          "who": "Guard",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "narrate": "Even the babies sleep at seven, right in their prams.",
-          "t": 7.74,
-          "who": "Maya",
-          "pose": "slump",
-          "narrate_voice": "voice/narrator/04_even_the_babies_sleep.wav"
-        },
-        {
-          "face": "blink",
-          "t": 7.74,
-          "who": "Townie1",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 7.74,
-          "who": "Baker",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 7.74,
-          "who": "Guard",
-          "pose": "slump"
+          "pose": "arms_crossed"
         },
         {
           "face": "smile",
-          "narrate": "The town clock strikes seven, and every light goes out.",
-          "t": 10.08,
-          "who": "Arjun",
-          "pose": "idle",
-          "narrate_voice": "voice/narrator/05_the_town_clock_strikes.wav"
-        },
-        {
-          "face": "blink",
-          "t": 10.08,
-          "who": "Maya",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 10.08,
-          "who": "Townie1",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 10.08,
+          "t": 0.5,
           "who": "Baker",
-          "pose": "slump"
+          "pose": "idle"
         },
         {
-          "face": "blink",
-          "t": 10.08,
+          "face": "smug",
+          "narrate": "Every morning, the whole town waits for the bus with their arms *crossed.*",
+          "t": 3.51,
+          "who": "Maya",
+          "pose": "arms_crossed",
+          "narrate_voice": "voice/narrator/02_every_morning_the_whole.wav"
+        },
+        {
+          "face": "smug",
+          "t": 3.51,
           "who": "Guard",
-          "pose": "slump"
+          "pose": "arms_crossed"
         },
         {
           "face": "smile",
-          "narrate": "Nobody stays awake. Nobody... *except* me.",
-          "t": 12.41,
-          "who": "Arjun",
-          "pose": "idle",
-          "narrate_voice": "voice/narrator/06_nobody_stays_awake_nobody.wav"
-        },
-        {
-          "face": "blink",
-          "t": 12.41,
-          "who": "Maya",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 12.41,
-          "who": "Townie1",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 12.41,
+          "t": 3.51,
           "who": "Baker",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 12.41,
-          "who": "Guard",
-          "pose": "slump"
+          "pose": "idle"
         },
         {
           "face": "smile",
-          "narrate": "I stay *awake.* I'm the only one with open eyes.",
-          "t": 13.82,
+          "t": 3.51,
+          "who": "Arjun",
+          "pose": "idle"
+        },
+        {
+          "face": "smug",
+          "narrate": "First Maya crosses her arms. Then the baker. Then the guard.",
+          "t": 6.53,
+          "who": "Baker",
+          "pose": "arms_crossed",
+          "narrate_voice": "voice/narrator/03_first_maya_crosses_her.wav"
+        },
+        {
+          "face": "smug",
+          "t": 6.53,
+          "who": "Maya",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smug",
+          "t": 6.53,
+          "who": "Guard",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smile",
+          "t": 6.53,
+          "who": "Arjun",
+          "pose": "idle"
+        },
+        {
+          "face": "smug",
+          "narrate": "The mayor's sign says it plain: wait for the bus, arms crossed, *always.*",
+          "t": 9.07,
+          "who": "Guard",
+          "pose": "arms_crossed",
+          "narrate_voice": "voice/narrator/04_the_mayors_sign_says.wav"
+        },
+        {
+          "face": "smug",
+          "t": 9.07,
+          "who": "Maya",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smug",
+          "t": 9.07,
+          "who": "Baker",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smile",
+          "t": 9.07,
+          "who": "Arjun",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "narrate": "Nobody waits with their arms down. Nobody... except *me.*",
+          "t": 12.08,
           "who": "Arjun",
           "pose": "idle",
-          "narrate_voice": "voice/narrator/07_i_stay_awake_im.wav"
+          "narrate_voice": "voice/narrator/05_nobody_waits_with_their.wav"
         },
         {
-          "face": "blink",
-          "t": 13.82,
+          "face": "smug",
+          "t": 12.08,
           "who": "Maya",
-          "pose": "slump"
+          "pose": "arms_crossed"
         },
         {
-          "face": "blink",
-          "t": 13.82,
-          "who": "Townie1",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 13.82,
-          "who": "Baker",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 13.82,
+          "face": "smug",
+          "t": 12.08,
           "who": "Guard",
-          "pose": "slump"
+          "pose": "arms_crossed"
         },
         {
-          "face": "blink",
-          "narrate": "Maya sleeps with one eye open. She says it is for the dreams.",
-          "t": 16.09,
+          "face": "smug",
+          "t": 12.08,
+          "who": "Baker",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smile",
+          "narrate": "I wait with my arms down, and I smile at the morning.",
+          "t": 14.18,
+          "who": "Arjun",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/06_i_wait_with_my.wav"
+        },
+        {
+          "face": "smug",
+          "t": 14.18,
           "who": "Maya",
-          "pose": "slump",
-          "narrate_voice": "voice/narrator/08_maya_sleeps_with_one.wav"
+          "pose": "arms_crossed"
         },
         {
-          "face": "blink",
-          "t": 16.09,
-          "who": "Townie1",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 16.09,
-          "who": "Baker",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 16.09,
+          "face": "smug",
+          "t": 14.18,
           "who": "Guard",
-          "pose": "slump"
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smug",
+          "t": 14.18,
+          "who": "Baker",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "angry",
+          "narrate": "The Guard warned me twice already. One more time, and I leave town.",
+          "t": 16.94,
+          "who": "Guard",
+          "pose": "angry",
+          "narrate_voice": "voice/narrator/07_the_guard_warned_me.wav"
+        },
+        {
+          "face": "smug",
+          "t": 16.94,
+          "who": "Maya",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smug",
+          "t": 16.94,
+          "who": "Baker",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "worry",
+          "t": 16.94,
+          "who": "Arjun",
+          "pose": "idle"
         }
       ],
       "cast": [
         {
           "at": [
-            -3,
+            -0.5,
             -4
           ],
-          "face": "blink",
+          "face": "smile",
           "name": "Maya",
           "yaw": 0
         },
         {
           "at": [
-            0,
+            -4,
             -4
           ],
           "face": "smile",
-          "name": "Arjun",
-          "yaw": 0
-        },
-        {
-          "at": [
-            3,
-            -4
-          ],
-          "face": "blink",
-          "name": "Townie1",
-          "yaw": 0
-        },
-        {
-          "at": [
-            7,
-            -4
-          ],
-          "face": "blink",
           "name": "Baker",
           "yaw": 0
         },
         {
           "at": [
-            10,
+            -7.5,
             -4
           ],
-          "face": "blink",
+          "face": "smug",
           "name": "Guard",
+          "yaw": 0
+        },
+        {
+          "at": [
+            -11,
+            -4
+          ],
+          "face": "smile",
+          "name": "Arjun",
           "yaw": 0
         }
       ],
-      "seconds": 19.7,
+      "seconds": 20.4,
       "set": {
         "preset": "street",
-        "time": "evening",
-        "mood": "sunset",
+        "mood": "warm",
         "dress": [
           {
-            "asset": "clothing-table",
+            "asset": "city-kit-roads/road-sign-street",
             "at": [
-              7,
-              -3
+              -4,
+              18.5
             ],
-            "name": "counter"
-          },
-          {
-            "asset": "display-bread",
-            "at": [
-              7,
-              -3
-            ],
-            "z": 1.6,
-            "solid": false
+            "scale": 1.2,
+            "name": "mayor sign"
           }
         ]
       },
@@ -419,11 +336,11 @@
           "hold": true,
           "kind": "medium",
           "on": [
-            "Maya",
-            "Townie1",
-            "Arjun"
+            "Arjun",
+            "Guard"
           ],
-          "t": 0.0
+          "t": 0.0,
+          "side": -15
         },
         {
           "front": true,
@@ -431,51 +348,12 @@
           "kind": "wide",
           "on": [
             "Maya",
-            "Townie1",
-            "Arjun"
-          ],
-          "t": 2.83
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "medium",
-          "on": [
             "Baker",
             "Guard"
           ],
-          "t": 5.17
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "wide",
-          "on": [
-            "Maya",
-            "Townie1",
-            "Arjun"
-          ],
-          "t": 7.74
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "wide",
-          "on": [
-            "Maya",
-            "Townie1",
-            "Arjun"
-          ],
-          "t": 10.08
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "wide",
-          "on": [
-            "Arjun"
-          ],
-          "t": 12.41
+          "t": 3.51,
+          "side": -15,
+          "angle": "low"
         },
         {
           "front": true,
@@ -483,27 +361,80 @@
           "kind": "medium",
           "on": [
             "Arjun",
-            "Maya"
+            "Baker"
           ],
-          "t": 13.82
+          "t": 6.53,
+          "side": -15
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Arjun",
+            "Guard",
+            "Baker"
+          ],
+          "t": 9.07,
+          "side": -15,
+          "angle": "low"
         },
         {
           "front": true,
           "hold": true,
           "kind": "medium",
           "on": [
-            "Maya"
+            "Arjun",
+            "Guard"
           ],
-          "t": 16.09
+          "t": 12.08,
+          "side": -15
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Arjun",
+            "Guard",
+            "Baker"
+          ],
+          "t": 14.18,
+          "side": -15,
+          "angle": "low"
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "medium",
+          "on": [
+            "Arjun",
+            "Guard"
+          ],
+          "t": 16.94,
+          "side": -15
         }
       ],
-      "props": []
+      "props": [],
+      "establish": false
     },
     {
       "beats": [
         {
-          "face": "blink",
-          "pose": "idle",
+          "face": "neutral",
+          "pose": "arms_crossed",
+          "t": 0.0,
+          "who": "Maya"
+        },
+        {
+          "face": "neutral",
+          "pose": "arms_crossed",
+          "t": 0.0,
+          "who": "Baker"
+        },
+        {
+          "face": "angry",
+          "pose": "angry",
           "t": 0.0,
           "who": "Guard"
         },
@@ -515,10 +446,11 @@
         },
         {
           "face": "angry",
-          "narrate": "Night one, the guard caught me awake. He said, three strikes and you leave town.",
+          "narrate": "Yesterday he caught me again, waiting with my arms down.",
           "t": 0.5,
           "who": "Guard",
-          "narrate_voice": "voice/narrator/09_night_one_the_guard.wav"
+          "pose": "angry",
+          "narrate_voice": "voice/narrator/08_yesterday_he_caught_me.wav"
         },
         {
           "face": "worry",
@@ -527,96 +459,188 @@
           "pose": "idle"
         },
         {
-          "face": "worry",
-          "narrate": "Night two, I hid under my blanket with a torch. The guard knocked twice.",
-          "t": 3.97,
-          "who": "Arjun",
-          "pose": "cover_mouth_R",
-          "narrate_voice": "voice/narrator/10_night_two_i_hid.wav"
+          "face": "neutral",
+          "t": 0.5,
+          "who": "Maya",
+          "pose": "arms_crossed"
         },
         {
-          "face": "blink",
-          "t": 3.97,
+          "face": "neutral",
+          "t": 0.5,
+          "who": "Baker",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "angry",
+          "narrate": "Three *strikes,* he said, and this was strike three.",
+          "t": 2.83,
           "who": "Guard",
+          "pose": "angry",
+          "narrate_voice": "voice/narrator/09_three_strikes_he_said.wav"
+        },
+        {
+          "face": "worry",
+          "t": 2.83,
+          "who": "Arjun",
           "pose": "idle"
         },
         {
+          "face": "neutral",
+          "t": 2.83,
+          "who": "Maya",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "neutral",
+          "t": 2.83,
+          "who": "Baker",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "neutral",
+          "narrate": "The whole town watched, waiting for me to cross my arms.",
+          "t": 4.92,
+          "who": "Maya",
+          "pose": "arms_crossed",
+          "narrate_voice": "voice/narrator/10_the_whole_town_watched.wav"
+        },
+        {
+          "face": "angry",
+          "t": 4.92,
+          "who": "Guard",
+          "pose": "angry"
+        },
+        {
           "face": "worry",
-          "narrate": "I held my breath. He walked away. But my torch was still on.",
-          "t": 7.21,
+          "t": 4.92,
           "who": "Arjun",
-          "pose": "cover_mouth_R",
-          "narrate_voice": "voice/narrator/11_i_held_my_breath.wav"
+          "pose": "idle"
         },
         {
-          "face": "blink",
-          "t": 7.21,
-          "who": "Guard"
+          "face": "neutral",
+          "t": 4.92,
+          "who": "Baker",
+          "pose": "arms_crossed"
         },
         {
-          "speed": 5,
-          "t": 7.21,
-          "walk": [
-            [
-              -12,
-              4
-            ]
-          ],
-          "who": "Guard"
+          "face": "smile",
+          "narrate": "But I didn't. I kept my arms down.",
+          "t": 7.48,
+          "who": "Arjun",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/11_but_i_didnt_i.wav"
+        },
+        {
+          "face": "angry",
+          "t": 7.48,
+          "who": "Guard",
+          "pose": "angry"
+        },
+        {
+          "face": "neutral",
+          "t": 7.48,
+          "who": "Maya",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "neutral",
+          "t": 7.48,
+          "who": "Baker",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "angry",
+          "narrate": "The Guard raised his voice. The whole town went quiet.",
+          "t": 9.35,
+          "who": "Guard",
+          "pose": "angry",
+          "narrate_voice": "voice/narrator/12_the_guard_raised_his.wav"
+        },
+        {
+          "face": "worry",
+          "t": 9.35,
+          "who": "Arjun",
+          "pose": "idle"
+        },
+        {
+          "face": "neutral",
+          "t": 9.35,
+          "who": "Maya",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "neutral",
+          "t": 9.35,
+          "who": "Baker",
+          "pose": "arms_crossed"
         }
       ],
       "cast": [
         {
           "at": [
-            -9,
-            1
+            -0.5,
+            -4
           ],
-          "face": "blink",
+          "face": "neutral",
+          "name": "Maya",
+          "yaw": 0
+        },
+        {
+          "at": [
+            -4,
+            -4
+          ],
+          "face": "neutral",
+          "name": "Baker",
+          "yaw": 0
+        },
+        {
+          "at": [
+            -7.5,
+            -4
+          ],
+          "face": "angry",
           "name": "Guard",
           "yaw": 0
         },
         {
           "at": [
-            -6,
-            1
+            -11,
+            -4
           ],
           "face": "worry",
           "name": "Arjun",
           "yaw": 0
         }
       ],
-      "seconds": 10.6,
+      "seconds": 12.1,
       "set": {
-        "preset": "bedroom",
-        "time": "night"
+        "preset": "street",
+        "time": "evening",
+        "mood": "sunset",
+        "dress": [
+          {
+            "asset": "city-kit-roads/road-sign-street",
+            "at": [
+              -4,
+              18.5
+            ],
+            "scale": 1.2,
+            "name": "mayor sign"
+          }
+        ]
       },
       "shots": [
         {
           "kind": "wide",
           "on": [
-            "Guard",
-            "Arjun"
+            "Arjun",
+            "Guard"
           ],
-          "t": 0.0
-        },
-        {
-          "front": true,
+          "t": 0.0,
           "hold": true,
-          "kind": "wide",
-          "on": [
-            "Guard",
-            "Arjun"
-          ],
-          "t": 0.5
-        },
-        {
           "front": true,
-          "hold": true,
-          "kind": "medium",
-          "on": [
-            "Arjun"
-          ],
-          "t": 3.97
+          "side": 0
         },
         {
           "front": true,
@@ -626,24 +650,80 @@
             "Arjun",
             "Guard"
           ],
-          "t": 7.21
+          "t": 0.5,
+          "side": -15,
+          "angle": "low"
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Arjun",
+            "Guard"
+          ],
+          "t": 2.83,
+          "side": -15
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "medium",
+          "on": [
+            "Arjun",
+            "Guard"
+          ],
+          "t": 4.92,
+          "side": -15,
+          "angle": "low"
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "medium",
+          "on": [
+            "Arjun",
+            "Guard",
+            "Baker"
+          ],
+          "t": 7.48,
+          "side": -15,
+          "angle": "high"
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "medium",
+          "on": [
+            "Arjun",
+            "Guard"
+          ],
+          "t": 9.35,
+          "side": -15
         }
       ],
-      "props": [
-        {
-          "held_by": "Arjun",
-          "kind": "phone",
-          "name": "phone"
-        }
-      ]
+      "props": [],
+      "establish": false
     },
     {
       "beats": [
         {
-          "face": "blink",
-          "pose": "slump",
+          "face": "smug",
+          "pose": "arms_crossed",
           "t": 0.0,
           "who": "Maya"
+        },
+        {
+          "face": "smug",
+          "pose": "arms_crossed",
+          "t": 0.0,
+          "who": "Baker"
+        },
+        {
+          "face": "smug",
+          "pose": "arms_crossed",
+          "t": 0.0,
+          "who": "Guard"
         },
         {
           "face": "smile",
@@ -652,304 +732,219 @@
           "who": "Arjun"
         },
         {
-          "face": "blink",
-          "pose": "slump",
-          "t": 0.0,
+          "face": "smile",
+          "narrate": "I read the sign again. It never said cross your *arms.*",
+          "t": 0.5,
+          "who": "Arjun",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/13_i_read_the_sign.wav"
+        },
+        {
+          "face": "smug",
+          "t": 0.5,
+          "who": "Maya",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smug",
+          "t": 0.5,
+          "who": "Guard",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smug",
+          "t": 0.5,
+          "who": "Baker",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smile",
+          "narrate": "It only said, *wait* for the bus. I am waiting.",
+          "t": 3.23,
+          "who": "Arjun",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/14_it_only_said_wait.wav"
+        },
+        {
+          "face": "smug",
+          "t": 3.23,
+          "who": "Maya",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smug",
+          "t": 3.23,
+          "who": "Guard",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smug",
+          "t": 3.23,
+          "who": "Baker",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "neutral",
+          "narrate": "The Guard read the sign again. Then he *smiled.*",
+          "t": 5.73,
+          "who": "Guard",
+          "pose": "arms_crossed",
+          "narrate_voice": "voice/narrator/15_the_guard_read_the.wav"
+        },
+        {
+          "face": "smug",
+          "t": 5.73,
+          "who": "Maya",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smug",
+          "t": 5.73,
+          "who": "Baker",
+          "pose": "arms_crossed"
+        },
+        {
+          "face": "smile",
+          "t": 5.73,
+          "who": "Arjun",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "pose": "idle",
+          "t": 6.04,
           "who": "Guard"
         },
         {
-          "face": "blink",
-          "pose": "slump",
-          "t": 0.0,
-          "who": "Baker"
-        },
-        {
-          "face": "blink",
-          "pose": "slump",
-          "t": 0.0,
-          "who": "Townie1"
-        },
-        {
-          "face": "blink",
-          "narrate": "Night three, I watched Maya's open eye. At *seven-oh-one,* it opened wide.",
-          "t": 0.5,
-          "who": "Maya",
-          "pose": "slump",
-          "narrate_voice": "voice/narrator/12_night_three_i_watched.wav"
-        },
-        {
-          "face": "blink",
-          "t": 0.5,
+          "face": "smile",
+          "narrate": "One by one, the town *uncrossed* their arms and waited.",
+          "t": 7.83,
           "who": "Guard",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 0.5,
-          "who": "Baker",
-          "pose": "slump"
-        },
-        {
-          "face": "blink",
-          "t": 0.5,
-          "who": "Townie1",
-          "pose": "slump"
-        },
-        {
-          "face": "smile",
           "pose": "idle",
-          "t": 2.33,
-          "who": "Maya"
+          "narrate_voice": "voice/narrator/16_one_by_one_the.wav"
         },
         {
           "face": "smile",
-          "narrate": "The lights came back on. The stalls opened. The whole town woke up.",
-          "t": 3.29,
+          "t": 7.83,
+          "who": "Maya",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 7.83,
+          "who": "Baker",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 7.83,
+          "who": "Arjun",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "narrate": "Crossing your arms was never about the bus. Only the waiting was.",
+          "t": 10.15,
+          "who": "Baker",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/17_crossing_your_arms_was.wav"
+        },
+        {
+          "face": "smile",
+          "t": 10.15,
+          "who": "Maya",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 10.15,
+          "who": "Guard",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 10.15,
+          "who": "Arjun",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "narrate": "Now we all wait with our arms *down.*",
+          "t": 13.12,
           "who": "Arjun",
           "pose": "idle",
-          "narrate_voice": "voice/narrator/13_the_lights_came_back.wav"
+          "narrate_voice": "voice/narrator/18_now_we_all_wait.wav"
         },
         {
           "face": "smile",
-          "t": 3.29,
+          "t": 13.12,
           "who": "Maya",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "t": 3.29,
+          "t": 13.12,
           "who": "Guard",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "t": 3.29,
+          "t": 13.12,
           "who": "Baker",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 3.29,
-          "who": "Townie1",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "narrate": "The baker was baking. The guard was dancing. The babies were laughing.",
-          "t": 6.36,
-          "who": "Guard",
-          "pose": "cheer",
-          "narrate_voice": "voice/narrator/14_the_baker_was_baking.wav"
-        },
-        {
-          "face": "smile",
-          "t": 6.36,
-          "who": "Maya",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 6.36,
-          "who": "Baker",
-          "pose": "lean_in"
-        },
-        {
-          "face": "smile",
-          "t": 6.36,
-          "who": "Townie1",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "narrate": "Maya winked at me. She said, we sleep at seven. For *one* *minute.*",
-          "t": 9.14,
-          "who": "Maya",
-          "pose": "idle",
-          "narrate_voice": "voice/narrator/15_maya_winked_at_me.wav"
-        },
-        {
-          "face": "smile",
-          "t": 9.14,
-          "who": "Guard",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 9.14,
-          "who": "Baker",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 9.14,
-          "who": "Townie1",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "narrate": "One minute of sleep, and the night is ours. The rule never said all night.",
-          "t": 12.15,
-          "who": "Arjun",
-          "pose": "idle",
-          "narrate_voice": "voice/narrator/16_one_minute_of_sleep.wav"
-        },
-        {
-          "face": "smile",
-          "t": 12.15,
-          "who": "Maya",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 12.15,
-          "who": "Guard",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 12.15,
-          "who": "Baker",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 12.15,
-          "who": "Townie1",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "narrate": "I slept my one minute. Then I danced till morning, with open eyes.",
-          "t": 15.61,
-          "who": "Arjun",
-          "pose": "cheer",
-          "narrate_voice": "voice/narrator/17_i_slept_my_one.wav"
-        },
-        {
-          "face": "smile",
-          "t": 15.61,
-          "who": "Maya",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 15.61,
-          "who": "Guard",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 15.61,
-          "who": "Baker",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 15.61,
-          "who": "Townie1",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "narrate": "In this town, everyone sleeps at seven. Me? I sleep at seven too — for exactly one minute.",
-          "t": 18.62,
-          "who": "Arjun",
-          "pose": "idle",
-          "narrate_voice": "voice/narrator/18_in_this_town_everyone.wav"
-        },
-        {
-          "face": "smile",
-          "t": 18.62,
-          "who": "Maya",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 18.62,
-          "who": "Guard",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 18.62,
-          "who": "Baker",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 18.62,
-          "who": "Townie1",
           "pose": "idle"
         }
       ],
       "cast": [
         {
           "at": [
-            -6,
+            -0.5,
             -4
           ],
-          "face": "blink",
+          "face": "smug",
           "name": "Maya",
           "yaw": 0
         },
         {
           "at": [
-            0,
+            -4,
             -4
           ],
-          "face": "smile",
-          "name": "Arjun",
-          "yaw": 0
-        },
-        {
-          "at": [
-            3,
-            -4
-          ],
-          "face": "blink",
-          "name": "Guard",
-          "yaw": 0
-        },
-        {
-          "at": [
-            6,
-            -4
-          ],
-          "face": "blink",
+          "face": "smug",
           "name": "Baker",
           "yaw": 0
         },
         {
           "at": [
-            9,
+            -7.5,
             -4
           ],
-          "face": "blink",
-          "name": "Townie1",
+          "face": "smug",
+          "name": "Guard",
+          "yaw": 0
+        },
+        {
+          "at": [
+            -11,
+            -4
+          ],
+          "face": "smile",
+          "name": "Arjun",
           "yaw": 0
         }
       ],
-      "seconds": 23.2,
+      "seconds": 15.5,
       "set": {
         "preset": "street",
-        "time": "night",
+        "mood": "warm",
         "dress": [
           {
-            "asset": "clothing-table",
+            "asset": "city-kit-roads/road-sign-street",
             "at": [
-              6,
-              -3
+              -4,
+              18.5
             ],
-            "name": "counter"
-          },
-          {
-            "asset": "display-bread",
-            "at": [
-              6,
-              -3
-            ],
-            "z": 1.6,
-            "solid": false
+            "scale": 1.2,
+            "name": "mayor sign"
           }
         ]
       },
@@ -957,86 +952,93 @@
         {
           "kind": "wide",
           "on": [
+            "Arjun",
+            "Guard",
+            "Baker"
+          ],
+          "t": 0.0,
+          "hold": true,
+          "front": true,
+          "side": -30
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "medium",
+          "on": [
+            "Arjun",
+            "Guard"
+          ],
+          "t": 0.5,
+          "side": -15,
+          "angle": "low"
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "medium",
+          "on": [
+            "Arjun",
+            "Guard",
+            "Baker"
+          ],
+          "t": 3.23,
+          "side": -15,
+          "angle": "high"
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "medium",
+          "on": [
+            "Guard"
+          ],
+          "t": 5.73,
+          "side": -15,
+          "angle": "low"
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "medium",
+          "on": [
+            "Arjun",
+            "Guard",
+            "Baker"
+          ],
+          "t": 7.83,
+          "side": -15,
+          "angle": "high"
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "medium",
+          "on": [
+            "Arjun",
+            "Baker"
+          ],
+          "t": 10.15,
+          "side": -15
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Arjun",
+            "Guard",
             "Maya",
-            "Arjun",
-            "Guard"
+            "Baker"
           ],
-          "t": 0.0
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "medium",
-          "on": [
-            "Maya"
-          ],
-          "t": 0.5
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "wide",
-          "on": [
-            "Maya",
-            "Arjun",
-            "Guard"
-          ],
-          "t": 3.29
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "wide",
-          "on": [
-            "Baker",
-            "Guard"
-          ],
-          "t": 6.36
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "medium",
-          "on": [
-            "Maya"
-          ],
-          "t": 9.14
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "wide",
-          "on": [
-            "Arjun",
-            "Maya"
-          ],
-          "t": 12.15
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "wide",
-          "on": [
-            "Arjun"
-          ],
-          "t": 15.61
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "medium",
-          "on": [
-            "Arjun"
-          ],
-          "t": 18.62
+          "t": 13.12,
+          "side": -15,
+          "keep_two": true
         }
       ],
       "props": [],
-      "crowd": {
-        "area": "back",
-        "n": 8
-      }
+      "establish": false
     }
   ],
-  "title": "Everyone Sleeps at Seven"
+  "title": "Everyone Crosses Their Arms When They Wait"
 }
