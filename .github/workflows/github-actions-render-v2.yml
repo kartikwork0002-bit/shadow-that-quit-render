@@ -65,6 +65,8 @@ jobs:
           mkdir -p nocodehack-engine/stories/shadow-that-quit
           cp story.json nocodehack-engine/stories/shadow-that-quit/story.json
           cp -r voice nocodehack-engine/stories/shadow-that-quit/voice
+          cp engine-patch/rooms.py nocodehack-engine/rooms.py
+          cp engine-patch/tools/story_lint.py nocodehack-engine/tools/story_lint.py
       - name: Render chunk
         working-directory: nocodehack-engine
         timeout-minutes: 300
