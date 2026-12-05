@@ -4,22 +4,22 @@
     {
       "dur": 1.2,
       "scene": 1,
-      "t": 9.07,
-      "text": "WAIT FOR THE BUS, ARMS CROSSED, ALWAYS",
+      "t": 8.6,
+      "text": "GOODBYE, AND WAVE OFF",
       "type": "label"
     },
     {
       "dur": 1.2,
       "scene": 2,
-      "t": 2.83,
+      "t": 3.05,
       "text": "THREE STRIKES",
       "type": "label"
     },
     {
       "dur": 1.2,
       "scene": 3,
-      "t": 3.23,
-      "text": "IT ONLY SAID, WAIT FOR THE BUS",
+      "t": 2.91,
+      "text": "IT ONLY SAID, GOODBYE",
       "type": "label"
     }
   ],
@@ -73,7 +73,13 @@
           "face": "smile",
           "pose": "idle",
           "t": 0.0,
-          "who": "Maya"
+          "who": "Arjun"
+        },
+        {
+          "face": "smug",
+          "pose": "dismiss_R",
+          "t": 0.0,
+          "who": "Guard"
         },
         {
           "face": "smile",
@@ -82,20 +88,14 @@
           "who": "Baker"
         },
         {
-          "face": "smug",
-          "pose": "arms_crossed",
-          "t": 0.0,
-          "who": "Guard"
-        },
-        {
           "face": "smile",
           "pose": "idle",
           "t": 0.0,
-          "who": "Arjun"
+          "who": "Maya"
         },
         {
           "face": "smile",
-          "narrate": "In this town, everyone *crosses* their arms when they wait — except me.",
+          "narrate": "In this town, everyone waves off when they say goodbye — except me.",
           "t": 0.5,
           "who": "Arjun",
           "pose": "idle",
@@ -111,7 +111,7 @@
           "face": "smug",
           "t": 0.5,
           "who": "Guard",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smile",
@@ -121,17 +121,17 @@
         },
         {
           "face": "smug",
-          "narrate": "Every morning, the whole town waits for the bus with their arms *crossed.*",
+          "narrate": "Every morning, Maya waves off *first* when she says her morning goodbye.",
           "t": 3.51,
           "who": "Maya",
-          "pose": "arms_crossed",
-          "narrate_voice": "voice/narrator/02_every_morning_the_whole.wav"
+          "pose": "dismiss_R",
+          "narrate_voice": "voice/narrator/02_every_morning_maya_waves.wav"
         },
         {
           "face": "smug",
           "t": 3.51,
           "who": "Guard",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smile",
@@ -147,131 +147,131 @@
         },
         {
           "face": "smug",
-          "narrate": "First Maya crosses her arms. Then the baker. Then the guard.",
-          "t": 6.53,
+          "narrate": "First Maya *waves* off. Then the baker. Then the guard.",
+          "t": 6.29,
           "who": "Baker",
-          "pose": "arms_crossed",
-          "narrate_voice": "voice/narrator/03_first_maya_crosses_her.wav"
+          "pose": "dismiss_R",
+          "narrate_voice": "voice/narrator/03_first_maya_waves_off.wav"
         },
         {
           "face": "smug",
-          "t": 6.53,
+          "t": 6.29,
           "who": "Maya",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smug",
-          "t": 6.53,
+          "t": 6.29,
           "who": "Guard",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smile",
-          "t": 6.53,
+          "t": 6.29,
           "who": "Arjun",
           "pose": "idle"
         },
         {
           "face": "smug",
-          "narrate": "The mayor's sign says it plain: wait for the bus, arms crossed, *always.*",
-          "t": 9.07,
+          "narrate": "The mayor's sign says it plain: *goodbye,* and wave off.",
+          "t": 8.6,
           "who": "Guard",
-          "pose": "arms_crossed",
+          "pose": "dismiss_R",
           "narrate_voice": "voice/narrator/04_the_mayors_sign_says.wav"
         },
         {
           "face": "smug",
-          "t": 9.07,
+          "t": 8.6,
           "who": "Maya",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smug",
-          "t": 9.07,
+          "t": 8.6,
           "who": "Baker",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smile",
-          "t": 9.07,
+          "t": 8.6,
           "who": "Arjun",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "narrate": "Nobody waits with their arms down. Nobody... except *me.*",
-          "t": 12.08,
+          "narrate": "Nobody says goodbye with their hands *down.* Nobody... except me.",
+          "t": 10.93,
           "who": "Arjun",
           "pose": "idle",
-          "narrate_voice": "voice/narrator/05_nobody_waits_with_their.wav"
+          "narrate_voice": "voice/narrator/05_nobody_says_goodbye_with.wav"
         },
         {
           "face": "smug",
-          "t": 12.08,
+          "t": 10.93,
           "who": "Maya",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smug",
-          "t": 12.08,
+          "t": 10.93,
           "who": "Guard",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smug",
-          "t": 12.08,
+          "t": 10.93,
           "who": "Baker",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smile",
-          "narrate": "I wait with my arms down, and I smile at the morning.",
-          "t": 14.18,
+          "narrate": "I say goodbye with my hands down, and I smile at the morning sun.",
+          "t": 13.25,
           "who": "Arjun",
           "pose": "idle",
-          "narrate_voice": "voice/narrator/06_i_wait_with_my.wav"
+          "narrate_voice": "voice/narrator/06_i_say_goodbye_with.wav"
         },
         {
           "face": "smug",
-          "t": 14.18,
+          "t": 13.25,
           "who": "Maya",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smug",
-          "t": 14.18,
+          "t": 13.25,
           "who": "Guard",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smug",
-          "t": 14.18,
+          "t": 13.25,
           "who": "Baker",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "angry",
           "narrate": "The Guard warned me twice already. One more time, and I leave town.",
-          "t": 16.94,
+          "t": 16.66,
           "who": "Guard",
           "pose": "angry",
           "narrate_voice": "voice/narrator/07_the_guard_warned_me.wav"
         },
         {
           "face": "smug",
-          "t": 16.94,
+          "t": 16.66,
           "who": "Maya",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smug",
-          "t": 16.94,
+          "t": 16.66,
           "who": "Baker",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "worry",
-          "t": 16.94,
+          "t": 16.66,
           "who": "Arjun",
           "pose": "idle"
         }
@@ -283,21 +283,12 @@
             -4
           ],
           "face": "smile",
-          "name": "Maya",
+          "name": "Arjun",
           "yaw": 0
         },
         {
           "at": [
             -4,
-            -4
-          ],
-          "face": "smile",
-          "name": "Baker",
-          "yaw": 0
-        },
-        {
-          "at": [
-            -7.5,
             -4
           ],
           "face": "smug",
@@ -306,18 +297,28 @@
         },
         {
           "at": [
+            -7.5,
+            -4
+          ],
+          "face": "smile",
+          "name": "Baker",
+          "yaw": 0
+        },
+        {
+          "at": [
             -11,
             -4
           ],
           "face": "smile",
-          "name": "Arjun",
+          "name": "Maya",
           "yaw": 0
         }
       ],
-      "seconds": 20.4,
+      "seconds": 20.1,
       "set": {
         "preset": "street",
         "mood": "warm",
+        "trees": false,
         "dress": [
           {
             "asset": "city-kit-roads/road-sign-street",
@@ -337,7 +338,8 @@
           "kind": "medium",
           "on": [
             "Arjun",
-            "Guard"
+            "Guard",
+            "Baker"
           ],
           "t": 0.0,
           "side": -15
@@ -345,25 +347,12 @@
         {
           "front": true,
           "hold": true,
-          "kind": "wide",
+          "kind": "medium",
           "on": [
             "Maya",
-            "Baker",
-            "Guard"
+            "Baker"
           ],
           "t": 3.51,
-          "side": -15,
-          "angle": "low"
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "medium",
-          "on": [
-            "Arjun",
-            "Baker"
-          ],
-          "t": 6.53,
           "side": -15
         },
         {
@@ -375,20 +364,9 @@
             "Guard",
             "Baker"
           ],
-          "t": 9.07,
+          "t": 6.29,
           "side": -15,
-          "angle": "low"
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "medium",
-          "on": [
-            "Arjun",
-            "Guard"
-          ],
-          "t": 12.08,
-          "side": -15
+          "angle": "high"
         },
         {
           "front": true,
@@ -399,9 +377,35 @@
             "Guard",
             "Baker"
           ],
-          "t": 14.18,
+          "t": 8.6,
           "side": -15,
-          "angle": "low"
+          "angle": "high"
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Arjun",
+            "Guard",
+            "Baker"
+          ],
+          "t": 10.93,
+          "side": -15,
+          "angle": "high"
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Arjun",
+            "Guard",
+            "Baker"
+          ],
+          "t": 13.25,
+          "side": -15,
+          "angle": "high"
         },
         {
           "front": true,
@@ -411,7 +415,7 @@
             "Arjun",
             "Guard"
           ],
-          "t": 16.94,
+          "t": 16.66,
           "side": -15
         }
       ],
@@ -421,16 +425,10 @@
     {
       "beats": [
         {
-          "face": "neutral",
-          "pose": "arms_crossed",
+          "face": "worry",
+          "pose": "idle",
           "t": 0.0,
-          "who": "Maya"
-        },
-        {
-          "face": "neutral",
-          "pose": "arms_crossed",
-          "t": 0.0,
-          "who": "Baker"
+          "who": "Arjun"
         },
         {
           "face": "angry",
@@ -439,14 +437,20 @@
           "who": "Guard"
         },
         {
-          "face": "worry",
-          "pose": "idle",
+          "face": "smug",
+          "pose": "dismiss_R",
           "t": 0.0,
-          "who": "Arjun"
+          "who": "Baker"
+        },
+        {
+          "face": "neutral",
+          "pose": "dismiss_R",
+          "t": 0.0,
+          "who": "Maya"
         },
         {
           "face": "angry",
-          "narrate": "Yesterday he caught me again, waiting with my arms down.",
+          "narrate": "Yesterday he caught me again, saying goodbye with my hands down.",
           "t": 0.5,
           "who": "Guard",
           "pose": "angry",
@@ -462,117 +466,117 @@
           "face": "neutral",
           "t": 0.5,
           "who": "Maya",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
-          "face": "neutral",
+          "face": "smug",
           "t": 0.5,
           "who": "Baker",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "angry",
           "narrate": "Three *strikes,* he said, and this was strike three.",
-          "t": 2.83,
+          "t": 3.05,
           "who": "Guard",
           "pose": "angry",
           "narrate_voice": "voice/narrator/09_three_strikes_he_said.wav"
         },
         {
           "face": "worry",
-          "t": 2.83,
+          "t": 3.05,
           "who": "Arjun",
           "pose": "idle"
         },
         {
           "face": "neutral",
-          "t": 2.83,
+          "t": 3.05,
           "who": "Maya",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
-          "face": "neutral",
-          "t": 2.83,
+          "face": "smug",
+          "t": 3.05,
           "who": "Baker",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "neutral",
-          "narrate": "The whole town watched, waiting for me to cross my arms.",
-          "t": 4.92,
+          "narrate": "The whole town watched, waiting for me to wave off.",
+          "t": 5.15,
           "who": "Maya",
-          "pose": "arms_crossed",
+          "pose": "dismiss_R",
           "narrate_voice": "voice/narrator/10_the_whole_town_watched.wav"
         },
         {
           "face": "angry",
-          "t": 4.92,
+          "t": 5.15,
           "who": "Guard",
           "pose": "angry"
         },
         {
           "face": "worry",
-          "t": 4.92,
+          "t": 5.15,
           "who": "Arjun",
           "pose": "idle"
         },
         {
-          "face": "neutral",
-          "t": 4.92,
+          "face": "smug",
+          "t": 5.15,
           "who": "Baker",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smile",
-          "narrate": "But I didn't. I kept my arms down.",
-          "t": 7.48,
+          "narrate": "But I didn't. I said it plain and simple, with my hands down.",
+          "t": 7.64,
           "who": "Arjun",
           "pose": "idle",
           "narrate_voice": "voice/narrator/11_but_i_didnt_i.wav"
         },
         {
           "face": "angry",
-          "t": 7.48,
+          "t": 7.64,
           "who": "Guard",
           "pose": "angry"
         },
         {
           "face": "neutral",
-          "t": 7.48,
+          "t": 7.64,
           "who": "Maya",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
-          "face": "neutral",
-          "t": 7.48,
+          "face": "smug",
+          "t": 7.64,
           "who": "Baker",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "angry",
           "narrate": "The Guard raised his voice. The whole town went quiet.",
-          "t": 9.35,
+          "t": 10.74,
           "who": "Guard",
           "pose": "angry",
           "narrate_voice": "voice/narrator/12_the_guard_raised_his.wav"
         },
         {
           "face": "worry",
-          "t": 9.35,
+          "t": 10.74,
           "who": "Arjun",
           "pose": "idle"
         },
         {
           "face": "neutral",
-          "t": 9.35,
+          "t": 10.74,
           "who": "Maya",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
-          "face": "neutral",
-          "t": 9.35,
+          "face": "smug",
+          "t": 10.74,
           "who": "Baker",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         }
       ],
       "cast": [
@@ -581,22 +585,13 @@
             -0.5,
             -4
           ],
-          "face": "neutral",
-          "name": "Maya",
+          "face": "worry",
+          "name": "Arjun",
           "yaw": 0
         },
         {
           "at": [
             -4,
-            -4
-          ],
-          "face": "neutral",
-          "name": "Baker",
-          "yaw": 0
-        },
-        {
-          "at": [
-            -7.5,
             -4
           ],
           "face": "angry",
@@ -605,18 +600,28 @@
         },
         {
           "at": [
+            -7.5,
+            -4
+          ],
+          "face": "smug",
+          "name": "Baker",
+          "yaw": 0
+        },
+        {
+          "at": [
             -11,
             -4
           ],
-          "face": "worry",
-          "name": "Arjun",
+          "face": "neutral",
+          "name": "Maya",
           "yaw": 0
         }
       ],
-      "seconds": 12.1,
+      "seconds": 13.5,
       "set": {
         "preset": "street",
         "time": "evening",
+        "trees": false,
         "mood": "sunset",
         "dress": [
           {
@@ -632,48 +637,13 @@
       },
       "shots": [
         {
-          "kind": "wide",
+          "front": true,
+          "hold": true,
+          "kind": "medium",
           "on": [
-            "Arjun",
             "Guard"
           ],
           "t": 0.0,
-          "hold": true,
-          "front": true,
-          "side": 0
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "medium",
-          "on": [
-            "Arjun",
-            "Guard"
-          ],
-          "t": 0.5,
-          "side": -15,
-          "angle": "low"
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "wide",
-          "on": [
-            "Arjun",
-            "Guard"
-          ],
-          "t": 2.83,
-          "side": -15
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "medium",
-          "on": [
-            "Arjun",
-            "Guard"
-          ],
-          "t": 4.92,
           "side": -15,
           "angle": "low"
         },
@@ -686,9 +656,19 @@
             "Guard",
             "Baker"
           ],
-          "t": 7.48,
-          "side": -15,
-          "angle": "high"
+          "t": 3.05,
+          "side": -15
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "medium",
+          "on": [
+            "Maya",
+            "Baker"
+          ],
+          "t": 5.15,
+          "side": -15
         },
         {
           "front": true,
@@ -696,10 +676,22 @@
           "kind": "medium",
           "on": [
             "Arjun",
+            "Guard",
+            "Baker"
+          ],
+          "t": 7.64,
+          "side": -15
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "medium",
+          "on": [
             "Guard"
           ],
-          "t": 9.35,
-          "side": -15
+          "t": 10.74,
+          "side": -15,
+          "angle": "low"
         }
       ],
       "props": [],
@@ -708,32 +700,32 @@
     {
       "beats": [
         {
-          "face": "smug",
-          "pose": "arms_crossed",
-          "t": 0.0,
-          "who": "Maya"
-        },
-        {
-          "face": "smug",
-          "pose": "arms_crossed",
-          "t": 0.0,
-          "who": "Baker"
-        },
-        {
-          "face": "smug",
-          "pose": "arms_crossed",
-          "t": 0.0,
-          "who": "Guard"
-        },
-        {
           "face": "smile",
           "pose": "idle",
           "t": 0.0,
           "who": "Arjun"
         },
         {
+          "face": "smug",
+          "pose": "dismiss_R",
+          "t": 0.0,
+          "who": "Guard"
+        },
+        {
+          "face": "smug",
+          "pose": "dismiss_R",
+          "t": 0.0,
+          "who": "Baker"
+        },
+        {
+          "face": "smug",
+          "pose": "dismiss_R",
+          "t": 0.0,
+          "who": "Maya"
+        },
+        {
           "face": "smile",
-          "narrate": "I read the sign again. It never said cross your *arms.*",
+          "narrate": "I read the sign again. It *never* said wave off.",
           "t": 0.5,
           "who": "Arjun",
           "pose": "idle",
@@ -743,153 +735,153 @@
           "face": "smug",
           "t": 0.5,
           "who": "Maya",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smug",
           "t": 0.5,
           "who": "Guard",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smug",
           "t": 0.5,
           "who": "Baker",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smile",
-          "narrate": "It only said, *wait* for the bus. I am waiting.",
-          "t": 3.23,
+          "narrate": "It only said, *goodbye.* I am saying goodbye right now.",
+          "t": 2.91,
           "who": "Arjun",
           "pose": "idle",
-          "narrate_voice": "voice/narrator/14_it_only_said_wait.wav"
+          "narrate_voice": "voice/narrator/14_it_only_said_goodbye.wav"
         },
         {
           "face": "smug",
-          "t": 3.23,
+          "t": 2.91,
           "who": "Maya",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smug",
-          "t": 3.23,
+          "t": 2.91,
           "who": "Guard",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smug",
-          "t": 3.23,
+          "t": 2.91,
           "who": "Baker",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "neutral",
           "narrate": "The Guard read the sign again. Then he *smiled.*",
-          "t": 5.73,
+          "t": 5.22,
           "who": "Guard",
-          "pose": "arms_crossed",
+          "pose": "dismiss_R",
           "narrate_voice": "voice/narrator/15_the_guard_read_the.wav"
         },
         {
           "face": "smug",
-          "t": 5.73,
+          "t": 5.22,
           "who": "Maya",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smug",
-          "t": 5.73,
+          "t": 5.22,
           "who": "Baker",
-          "pose": "arms_crossed"
+          "pose": "dismiss_R"
         },
         {
           "face": "smile",
-          "t": 5.73,
+          "t": 5.22,
           "who": "Arjun",
           "pose": "idle"
         },
         {
           "face": "smile",
           "pose": "idle",
-          "t": 6.04,
+          "t": 5.53,
           "who": "Guard"
         },
         {
           "face": "smile",
-          "narrate": "One by one, the town *uncrossed* their arms and waited.",
-          "t": 7.83,
+          "narrate": "One by one, the town *lowered* their hands and said goodbye.",
+          "t": 7.33,
           "who": "Guard",
           "pose": "idle",
           "narrate_voice": "voice/narrator/16_one_by_one_the.wav"
         },
         {
           "face": "smile",
-          "t": 7.83,
+          "t": 7.33,
           "who": "Maya",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "t": 7.83,
+          "t": 7.33,
           "who": "Baker",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "t": 7.83,
+          "t": 7.33,
           "who": "Arjun",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "narrate": "Crossing your arms was never about the bus. Only the waiting was.",
-          "t": 10.15,
+          "narrate": "Waving off was never about the goodbye. Only the goodbye was.",
+          "t": 9.88,
           "who": "Baker",
           "pose": "idle",
-          "narrate_voice": "voice/narrator/17_crossing_your_arms_was.wav"
+          "narrate_voice": "voice/narrator/17_waving_off_was_never.wav"
         },
         {
           "face": "smile",
-          "t": 10.15,
+          "t": 9.88,
           "who": "Maya",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "t": 10.15,
+          "t": 9.88,
           "who": "Guard",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "t": 10.15,
+          "t": 9.88,
           "who": "Arjun",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "narrate": "Now we all wait with our arms *down.*",
-          "t": 13.12,
+          "narrate": "Now we all say goodbye with our hands *down.*",
+          "t": 12.43,
           "who": "Arjun",
           "pose": "idle",
-          "narrate_voice": "voice/narrator/18_now_we_all_wait.wav"
+          "narrate_voice": "voice/narrator/18_now_we_all_say.wav"
         },
         {
           "face": "smile",
-          "t": 13.12,
+          "t": 12.43,
           "who": "Maya",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "t": 13.12,
+          "t": 12.43,
           "who": "Guard",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "t": 13.12,
+          "t": 12.43,
           "who": "Baker",
           "pose": "idle"
         }
@@ -900,8 +892,8 @@
             -0.5,
             -4
           ],
-          "face": "smug",
-          "name": "Maya",
+          "face": "smile",
+          "name": "Arjun",
           "yaw": 0
         },
         {
@@ -910,7 +902,7 @@
             -4
           ],
           "face": "smug",
-          "name": "Baker",
+          "name": "Guard",
           "yaw": 0
         },
         {
@@ -919,7 +911,7 @@
             -4
           ],
           "face": "smug",
-          "name": "Guard",
+          "name": "Baker",
           "yaw": 0
         },
         {
@@ -927,15 +919,16 @@
             -11,
             -4
           ],
-          "face": "smile",
-          "name": "Arjun",
+          "face": "smug",
+          "name": "Maya",
           "yaw": 0
         }
       ],
-      "seconds": 15.5,
+      "seconds": 15.1,
       "set": {
         "preset": "street",
         "mood": "warm",
+        "trees": false,
         "dress": [
           {
             "asset": "city-kit-roads/road-sign-street",
@@ -950,26 +943,14 @@
       },
       "shots": [
         {
-          "kind": "wide",
+          "front": true,
+          "hold": true,
+          "kind": "medium",
           "on": [
             "Arjun",
-            "Guard",
-            "Baker"
+            "Guard"
           ],
           "t": 0.0,
-          "hold": true,
-          "front": true,
-          "side": -30
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "medium",
-          "on": [
-            "Arjun",
-            "Guard"
-          ],
-          "t": 0.5,
           "side": -15,
           "angle": "low"
         },
@@ -982,7 +963,7 @@
             "Guard",
             "Baker"
           ],
-          "t": 3.23,
+          "t": 2.91,
           "side": -15,
           "angle": "high"
         },
@@ -993,7 +974,7 @@
           "on": [
             "Guard"
           ],
-          "t": 5.73,
+          "t": 5.22,
           "side": -15,
           "angle": "low"
         },
@@ -1006,19 +987,7 @@
             "Guard",
             "Baker"
           ],
-          "t": 7.83,
-          "side": -15,
-          "angle": "high"
-        },
-        {
-          "front": true,
-          "hold": true,
-          "kind": "medium",
-          "on": [
-            "Arjun",
-            "Baker"
-          ],
-          "t": 10.15,
+          "t": 7.33,
           "side": -15
         },
         {
@@ -1028,17 +997,29 @@
           "on": [
             "Arjun",
             "Guard",
-            "Maya",
             "Baker"
           ],
-          "t": 13.12,
+          "t": 9.88,
           "side": -15,
-          "keep_two": true
+          "angle": "high"
+        },
+        {
+          "front": true,
+          "hold": true,
+          "kind": "wide",
+          "on": [
+            "Arjun",
+            "Guard",
+            "Baker"
+          ],
+          "t": 12.43,
+          "side": -15,
+          "angle": "high"
         }
       ],
       "props": [],
       "establish": false
     }
   ],
-  "title": "Everyone Crosses Their Arms When They Wait"
+  "title": "Everyone Waves Off When They Say Goodbye"
 }
