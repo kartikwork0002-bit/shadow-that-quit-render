@@ -4,22 +4,22 @@
     {
       "dur": 1.2,
       "scene": 1,
-      "t": 8.6,
-      "text": "GOODBYE, AND WAVE OFF",
+      "t": 7.46,
+      "text": "WELCOME, WITH OPEN PALMS",
       "type": "label"
     },
     {
       "dur": 1.2,
       "scene": 2,
-      "t": 3.05,
+      "t": 2.82,
       "text": "THREE STRIKES",
       "type": "label"
     },
     {
       "dur": 1.2,
       "scene": 3,
-      "t": 2.91,
-      "text": "IT ONLY SAID, GOODBYE",
+      "t": 3.06,
+      "text": "IT ONLY SAID, WELCOME",
       "type": "label"
     }
   ],
@@ -77,7 +77,7 @@
         },
         {
           "face": "smug",
-          "pose": "dismiss_R",
+          "pose": "open_palms",
           "t": 0.0,
           "who": "Guard"
         },
@@ -95,23 +95,17 @@
         },
         {
           "face": "smile",
-          "narrate": "In this town, everyone waves off when they say goodbye — except me.",
+          "narrate": "In this town, everyone welcomes with open palms — except me.",
           "t": 0.5,
           "who": "Arjun",
           "pose": "idle",
           "narrate_voice": "voice/narrator/01_in_this_town_everyone.wav"
         },
         {
-          "face": "smile",
-          "t": 0.5,
-          "who": "Maya",
-          "pose": "idle"
-        },
-        {
           "face": "smug",
           "t": 0.5,
           "who": "Guard",
-          "pose": "dismiss_R"
+          "pose": "open_palms"
         },
         {
           "face": "smile",
@@ -120,160 +114,166 @@
           "pose": "idle"
         },
         {
-          "face": "smug",
-          "narrate": "Every morning, Maya waves off *first* when she says her morning goodbye.",
-          "t": 3.51,
-          "who": "Maya",
-          "pose": "dismiss_R",
-          "narrate_voice": "voice/narrator/02_every_morning_maya_waves.wav"
-        },
-        {
-          "face": "smug",
-          "t": 3.51,
-          "who": "Guard",
-          "pose": "dismiss_R"
-        },
-        {
           "face": "smile",
-          "t": 3.51,
-          "who": "Baker",
+          "t": 0.5,
+          "who": "Maya",
           "pose": "idle"
         },
         {
+          "face": "smug",
+          "narrate": "Every single morning, Maya welcomes first with her open *palms.*",
+          "t": 3.05,
+          "who": "Maya",
+          "pose": "open_palms",
+          "narrate_voice": "voice/narrator/02_every_single_morning_maya.wav"
+        },
+        {
           "face": "smile",
-          "t": 3.51,
+          "t": 3.05,
           "who": "Arjun",
           "pose": "idle"
         },
         {
           "face": "smug",
-          "narrate": "First Maya *waves* off. Then the baker. Then the guard.",
-          "t": 6.29,
-          "who": "Baker",
-          "pose": "dismiss_R",
-          "narrate_voice": "voice/narrator/03_first_maya_waves_off.wav"
-        },
-        {
-          "face": "smug",
-          "t": 6.29,
-          "who": "Maya",
-          "pose": "dismiss_R"
-        },
-        {
-          "face": "smug",
-          "t": 6.29,
+          "t": 3.05,
           "who": "Guard",
-          "pose": "dismiss_R"
+          "pose": "open_palms"
+        },
+        {
+          "face": "smug",
+          "t": 3.05,
+          "who": "Baker",
+          "pose": "idle"
+        },
+        {
+          "face": "smug",
+          "narrate": "First Maya *welcomes.* Then the baker. Then the guard.",
+          "t": 5.38,
+          "who": "Baker",
+          "pose": "open_palms",
+          "narrate_voice": "voice/narrator/03_first_maya_welcomes_then.wav"
         },
         {
           "face": "smile",
-          "t": 6.29,
+          "t": 5.38,
           "who": "Arjun",
           "pose": "idle"
         },
         {
           "face": "smug",
-          "narrate": "The mayor's sign says it plain: *goodbye,* and wave off.",
-          "t": 8.6,
+          "t": 5.38,
           "who": "Guard",
-          "pose": "dismiss_R",
+          "pose": "open_palms"
+        },
+        {
+          "face": "smug",
+          "t": 5.38,
+          "who": "Maya",
+          "pose": "open_palms"
+        },
+        {
+          "face": "smug",
+          "narrate": "The mayor's sign says it plain: *welcome,* with open palms.",
+          "t": 7.46,
+          "who": "Guard",
+          "pose": "open_palms",
           "narrate_voice": "voice/narrator/04_the_mayors_sign_says.wav"
         },
         {
-          "face": "smug",
-          "t": 8.6,
-          "who": "Maya",
-          "pose": "dismiss_R"
-        },
-        {
-          "face": "smug",
-          "t": 8.6,
-          "who": "Baker",
-          "pose": "dismiss_R"
-        },
-        {
           "face": "smile",
-          "t": 8.6,
+          "t": 7.46,
           "who": "Arjun",
           "pose": "idle"
         },
         {
-          "face": "smile",
-          "narrate": "Nobody says goodbye with their hands *down.* Nobody... except me.",
-          "t": 10.93,
-          "who": "Arjun",
-          "pose": "idle",
-          "narrate_voice": "voice/narrator/05_nobody_says_goodbye_with.wav"
-        },
-        {
           "face": "smug",
-          "t": 10.93,
-          "who": "Maya",
-          "pose": "dismiss_R"
-        },
-        {
-          "face": "smug",
-          "t": 10.93,
-          "who": "Guard",
-          "pose": "dismiss_R"
-        },
-        {
-          "face": "smug",
-          "t": 10.93,
+          "t": 7.46,
           "who": "Baker",
-          "pose": "dismiss_R"
+          "pose": "open_palms"
+        },
+        {
+          "face": "smug",
+          "t": 7.46,
+          "who": "Maya",
+          "pose": "open_palms"
         },
         {
           "face": "smile",
-          "narrate": "I say goodbye with my hands down, and I smile at the morning sun.",
-          "t": 13.25,
+          "narrate": "Nobody welcomes with their hands down. Nobody... *except* me.",
+          "t": 9.79,
           "who": "Arjun",
           "pose": "idle",
-          "narrate_voice": "voice/narrator/06_i_say_goodbye_with.wav"
+          "narrate_voice": "voice/narrator/05_nobody_welcomes_with_their.wav"
         },
         {
           "face": "smug",
-          "t": 13.25,
-          "who": "Maya",
-          "pose": "dismiss_R"
-        },
-        {
-          "face": "smug",
-          "t": 13.25,
+          "t": 9.79,
           "who": "Guard",
-          "pose": "dismiss_R"
+          "pose": "open_palms"
         },
         {
           "face": "smug",
-          "t": 13.25,
+          "t": 9.79,
           "who": "Baker",
-          "pose": "dismiss_R"
+          "pose": "open_palms"
+        },
+        {
+          "face": "smug",
+          "t": 9.79,
+          "who": "Maya",
+          "pose": "open_palms"
+        },
+        {
+          "face": "smile",
+          "narrate": "I welcome with my hands down, and I *smile* at the morning sun.",
+          "t": 11.89,
+          "who": "Arjun",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/06_i_welcome_with_my.wav"
+        },
+        {
+          "face": "smug",
+          "t": 11.89,
+          "who": "Guard",
+          "pose": "open_palms"
+        },
+        {
+          "face": "smug",
+          "t": 11.89,
+          "who": "Baker",
+          "pose": "open_palms"
+        },
+        {
+          "face": "smug",
+          "t": 11.89,
+          "who": "Maya",
+          "pose": "open_palms"
         },
         {
           "face": "angry",
           "narrate": "The Guard warned me twice already. One more time, and I leave town.",
-          "t": 16.66,
+          "t": 15.06,
           "who": "Guard",
           "pose": "angry",
           "narrate_voice": "voice/narrator/07_the_guard_warned_me.wav"
         },
         {
-          "face": "smug",
-          "t": 16.66,
-          "who": "Maya",
-          "pose": "dismiss_R"
-        },
-        {
-          "face": "smug",
-          "t": 16.66,
-          "who": "Baker",
-          "pose": "dismiss_R"
-        },
-        {
           "face": "worry",
-          "t": 16.66,
+          "t": 15.06,
           "who": "Arjun",
           "pose": "idle"
+        },
+        {
+          "face": "smug",
+          "t": 15.06,
+          "who": "Baker",
+          "pose": "open_palms"
+        },
+        {
+          "face": "smug",
+          "t": 15.06,
+          "who": "Maya",
+          "pose": "open_palms"
         }
       ],
       "cast": [
@@ -314,7 +314,7 @@
           "yaw": 0
         }
       ],
-      "seconds": 20.1,
+      "seconds": 18.5,
       "set": {
         "preset": "street",
         "mood": "warm",
@@ -350,9 +350,10 @@
           "kind": "medium",
           "on": [
             "Maya",
-            "Baker"
+            "Baker",
+            "Guard"
           ],
-          "t": 3.51,
+          "t": 3.05,
           "side": -15
         },
         {
@@ -360,11 +361,11 @@
           "hold": true,
           "kind": "wide",
           "on": [
-            "Arjun",
-            "Guard",
-            "Baker"
+            "Maya",
+            "Baker",
+            "Guard"
           ],
-          "t": 6.29,
+          "t": 5.38,
           "side": -15,
           "angle": "high"
         },
@@ -377,7 +378,7 @@
             "Guard",
             "Baker"
           ],
-          "t": 8.6,
+          "t": 7.46,
           "side": -15,
           "angle": "high"
         },
@@ -390,7 +391,7 @@
             "Guard",
             "Baker"
           ],
-          "t": 10.93,
+          "t": 9.79,
           "side": -15,
           "angle": "high"
         },
@@ -403,7 +404,7 @@
             "Guard",
             "Baker"
           ],
-          "t": 13.25,
+          "t": 11.89,
           "side": -15,
           "angle": "high"
         },
@@ -415,7 +416,7 @@
             "Arjun",
             "Guard"
           ],
-          "t": 16.66,
+          "t": 15.06,
           "side": -15
         }
       ],
@@ -438,19 +439,19 @@
         },
         {
           "face": "smug",
-          "pose": "dismiss_R",
+          "pose": "open_palms",
           "t": 0.0,
           "who": "Baker"
         },
         {
           "face": "neutral",
-          "pose": "dismiss_R",
+          "pose": "open_palms",
           "t": 0.0,
           "who": "Maya"
         },
         {
           "face": "angry",
-          "narrate": "Yesterday he caught me again, saying goodbye with my hands down.",
+          "narrate": "Yesterday he caught me again, welcoming with my hands down.",
           "t": 0.5,
           "who": "Guard",
           "pose": "angry",
@@ -463,120 +464,120 @@
           "pose": "idle"
         },
         {
-          "face": "neutral",
-          "t": 0.5,
-          "who": "Maya",
-          "pose": "dismiss_R"
-        },
-        {
           "face": "smug",
           "t": 0.5,
           "who": "Baker",
-          "pose": "dismiss_R"
+          "pose": "open_palms"
+        },
+        {
+          "face": "neutral",
+          "t": 0.5,
+          "who": "Maya",
+          "pose": "open_palms"
         },
         {
           "face": "angry",
           "narrate": "Three *strikes,* he said, and this was strike three.",
-          "t": 3.05,
+          "t": 2.82,
           "who": "Guard",
           "pose": "angry",
           "narrate_voice": "voice/narrator/09_three_strikes_he_said.wav"
         },
         {
           "face": "worry",
-          "t": 3.05,
+          "t": 2.82,
           "who": "Arjun",
           "pose": "idle"
         },
         {
-          "face": "neutral",
-          "t": 3.05,
-          "who": "Maya",
-          "pose": "dismiss_R"
-        },
-        {
           "face": "smug",
-          "t": 3.05,
+          "t": 2.82,
           "who": "Baker",
-          "pose": "dismiss_R"
+          "pose": "open_palms"
         },
         {
           "face": "neutral",
-          "narrate": "The whole town watched, waiting for me to wave off.",
-          "t": 5.15,
+          "t": 2.82,
           "who": "Maya",
-          "pose": "dismiss_R",
+          "pose": "open_palms"
+        },
+        {
+          "face": "neutral",
+          "narrate": "The whole town watched closely, waiting for me to open my palms.",
+          "t": 4.92,
+          "who": "Maya",
+          "pose": "open_palms",
           "narrate_voice": "voice/narrator/10_the_whole_town_watched.wav"
         },
         {
+          "face": "worry",
+          "t": 4.92,
+          "who": "Arjun",
+          "pose": "idle"
+        },
+        {
           "face": "angry",
-          "t": 5.15,
+          "t": 4.92,
           "who": "Guard",
           "pose": "angry"
         },
         {
-          "face": "worry",
-          "t": 5.15,
-          "who": "Arjun",
-          "pose": "idle"
-        },
-        {
           "face": "smug",
-          "t": 5.15,
+          "t": 4.92,
           "who": "Baker",
-          "pose": "dismiss_R"
+          "pose": "open_palms"
         },
         {
           "face": "smile",
           "narrate": "But I didn't. I said it plain and simple, with my hands down.",
-          "t": 7.64,
+          "t": 7.67,
           "who": "Arjun",
           "pose": "idle",
           "narrate_voice": "voice/narrator/11_but_i_didnt_i.wav"
         },
         {
           "face": "angry",
-          "t": 7.64,
+          "t": 7.67,
           "who": "Guard",
           "pose": "angry"
         },
         {
-          "face": "neutral",
-          "t": 7.64,
-          "who": "Maya",
-          "pose": "dismiss_R"
+          "face": "smug",
+          "t": 7.67,
+          "who": "Baker",
+          "pose": "open_palms"
         },
         {
-          "face": "smug",
-          "t": 7.64,
-          "who": "Baker",
-          "pose": "dismiss_R"
+          "face": "neutral",
+          "t": 7.67,
+          "who": "Maya",
+          "pose": "open_palms"
         },
         {
           "face": "angry",
           "narrate": "The Guard raised his voice. The whole town went quiet.",
-          "t": 10.74,
+          "t": 10.75,
           "who": "Guard",
           "pose": "angry",
           "narrate_voice": "voice/narrator/12_the_guard_raised_his.wav"
         },
         {
           "face": "worry",
-          "t": 10.74,
+          "t": 10.75,
           "who": "Arjun",
           "pose": "idle"
         },
         {
-          "face": "neutral",
-          "t": 10.74,
-          "who": "Maya",
-          "pose": "dismiss_R"
+          "face": "smug",
+          "t": 10.75,
+          "who": "Baker",
+          "pose": "open_palms"
         },
         {
-          "face": "smug",
-          "t": 10.74,
-          "who": "Baker",
-          "pose": "dismiss_R"
+          "face": "neutral",
+          "t": 10.75,
+          "who": "Maya",
+          "pose": "open_palms"
         }
       ],
       "cast": [
@@ -656,7 +657,7 @@
             "Guard",
             "Baker"
           ],
-          "t": 3.05,
+          "t": 2.82,
           "side": -15
         },
         {
@@ -665,9 +666,10 @@
           "kind": "medium",
           "on": [
             "Maya",
-            "Baker"
+            "Baker",
+            "Guard"
           ],
-          "t": 5.15,
+          "t": 4.92,
           "side": -15
         },
         {
@@ -679,7 +681,7 @@
             "Guard",
             "Baker"
           ],
-          "t": 7.64,
+          "t": 7.67,
           "side": -15
         },
         {
@@ -689,7 +691,7 @@
           "on": [
             "Guard"
           ],
-          "t": 10.74,
+          "t": 10.75,
           "side": -15,
           "angle": "low"
         }
@@ -707,25 +709,25 @@
         },
         {
           "face": "smug",
-          "pose": "dismiss_R",
+          "pose": "open_palms",
           "t": 0.0,
           "who": "Guard"
         },
         {
           "face": "smug",
-          "pose": "dismiss_R",
+          "pose": "open_palms",
           "t": 0.0,
           "who": "Baker"
         },
         {
           "face": "smug",
-          "pose": "dismiss_R",
+          "pose": "open_palms",
           "t": 0.0,
           "who": "Maya"
         },
         {
           "face": "smile",
-          "narrate": "I read the sign again. It *never* said wave off.",
+          "narrate": "I read the sign again. It *never* said open your palms.",
           "t": 0.5,
           "who": "Arjun",
           "pose": "idle",
@@ -734,155 +736,155 @@
         {
           "face": "smug",
           "t": 0.5,
-          "who": "Maya",
-          "pose": "dismiss_R"
-        },
-        {
-          "face": "smug",
-          "t": 0.5,
           "who": "Guard",
-          "pose": "dismiss_R"
+          "pose": "open_palms"
         },
         {
           "face": "smug",
           "t": 0.5,
           "who": "Baker",
-          "pose": "dismiss_R"
+          "pose": "open_palms"
+        },
+        {
+          "face": "smug",
+          "t": 0.5,
+          "who": "Maya",
+          "pose": "open_palms"
         },
         {
           "face": "smile",
-          "narrate": "It only said, *goodbye.* I am saying goodbye right now.",
-          "t": 2.91,
+          "narrate": "It only said, welcome. I am welcoming you right now.",
+          "t": 3.06,
           "who": "Arjun",
           "pose": "idle",
-          "narrate_voice": "voice/narrator/14_it_only_said_goodbye.wav"
+          "narrate_voice": "voice/narrator/14_it_only_said_welcome.wav"
         },
         {
           "face": "smug",
-          "t": 2.91,
-          "who": "Maya",
-          "pose": "dismiss_R"
-        },
-        {
-          "face": "smug",
-          "t": 2.91,
+          "t": 3.06,
           "who": "Guard",
-          "pose": "dismiss_R"
+          "pose": "open_palms"
         },
         {
           "face": "smug",
-          "t": 2.91,
+          "t": 3.06,
           "who": "Baker",
-          "pose": "dismiss_R"
+          "pose": "open_palms"
+        },
+        {
+          "face": "smug",
+          "t": 3.06,
+          "who": "Maya",
+          "pose": "open_palms"
         },
         {
           "face": "neutral",
           "narrate": "The Guard read the sign again. Then he *smiled.*",
-          "t": 5.22,
+          "t": 5.39,
           "who": "Guard",
-          "pose": "dismiss_R",
+          "pose": "open_palms",
           "narrate_voice": "voice/narrator/15_the_guard_read_the.wav"
         },
         {
-          "face": "smug",
-          "t": 5.22,
-          "who": "Maya",
-          "pose": "dismiss_R"
-        },
-        {
-          "face": "smug",
-          "t": 5.22,
-          "who": "Baker",
-          "pose": "dismiss_R"
-        },
-        {
           "face": "smile",
-          "t": 5.22,
+          "t": 5.39,
           "who": "Arjun",
           "pose": "idle"
         },
         {
+          "face": "smug",
+          "t": 5.39,
+          "who": "Baker",
+          "pose": "open_palms"
+        },
+        {
+          "face": "smug",
+          "t": 5.39,
+          "who": "Maya",
+          "pose": "open_palms"
+        },
+        {
           "face": "smile",
           "pose": "idle",
-          "t": 5.53,
+          "t": 5.7,
           "who": "Guard"
         },
         {
           "face": "smile",
-          "narrate": "One by one, the town *lowered* their hands and said goodbye.",
-          "t": 7.33,
+          "narrate": "One by one, the town *lowered* their hands and welcomed.",
+          "t": 7.49,
           "who": "Guard",
           "pose": "idle",
           "narrate_voice": "voice/narrator/16_one_by_one_the.wav"
         },
         {
           "face": "smile",
-          "t": 7.33,
-          "who": "Maya",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 7.33,
-          "who": "Baker",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "t": 7.33,
+          "t": 7.49,
           "who": "Arjun",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "narrate": "Waving off was never about the goodbye. Only the goodbye was.",
-          "t": 9.88,
+          "t": 7.49,
           "who": "Baker",
-          "pose": "idle",
-          "narrate_voice": "voice/narrator/17_waving_off_was_never.wav"
+          "pose": "idle"
         },
         {
           "face": "smile",
-          "t": 9.88,
+          "t": 7.49,
           "who": "Maya",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "t": 9.88,
+          "narrate": "Welcoming was never about the open palms. Only the welcome was.",
+          "t": 10.0,
+          "who": "Baker",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/17_welcoming_was_never_about.wav"
+        },
+        {
+          "face": "smile",
+          "t": 10.0,
+          "who": "Arjun",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 10.0,
           "who": "Guard",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "t": 9.88,
-          "who": "Arjun",
-          "pose": "idle"
-        },
-        {
-          "face": "smile",
-          "narrate": "Now we all say goodbye with our hands *down.*",
-          "t": 12.43,
-          "who": "Arjun",
-          "pose": "idle",
-          "narrate_voice": "voice/narrator/18_now_we_all_say.wav"
-        },
-        {
-          "face": "smile",
-          "t": 12.43,
+          "t": 10.0,
           "who": "Maya",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "t": 12.43,
+          "narrate": "Now we all welcome with our hands *down.* together.",
+          "t": 12.56,
+          "who": "Arjun",
+          "pose": "idle",
+          "narrate_voice": "voice/narrator/18_now_we_all_welcome.wav"
+        },
+        {
+          "face": "smile",
+          "t": 12.56,
           "who": "Guard",
           "pose": "idle"
         },
         {
           "face": "smile",
-          "t": 12.43,
+          "t": 12.56,
           "who": "Baker",
+          "pose": "idle"
+        },
+        {
+          "face": "smile",
+          "t": 12.56,
+          "who": "Maya",
           "pose": "idle"
         }
       ],
@@ -963,7 +965,7 @@
             "Guard",
             "Baker"
           ],
-          "t": 2.91,
+          "t": 3.06,
           "side": -15,
           "angle": "high"
         },
@@ -974,7 +976,7 @@
           "on": [
             "Guard"
           ],
-          "t": 5.22,
+          "t": 5.39,
           "side": -15,
           "angle": "low"
         },
@@ -987,7 +989,7 @@
             "Guard",
             "Baker"
           ],
-          "t": 7.33,
+          "t": 7.49,
           "side": -15
         },
         {
@@ -999,7 +1001,7 @@
             "Guard",
             "Baker"
           ],
-          "t": 9.88,
+          "t": 10.0,
           "side": -15,
           "angle": "high"
         },
@@ -1012,7 +1014,7 @@
             "Guard",
             "Baker"
           ],
-          "t": 12.43,
+          "t": 12.56,
           "side": -15,
           "angle": "high"
         }
@@ -1021,5 +1023,5 @@
       "establish": false
     }
   ],
-  "title": "Everyone Waves Off When They Say Goodbye"
+  "title": "Everyone Welcomes With Open Palms"
 }
